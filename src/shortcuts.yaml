@@ -1,0 +1,5824 @@
+- app: macOS System
+  icon: apple
+  groups:
+    - name:
+        en: General
+        zh-CN: 通用
+        zh-TW: 一般
+        fr: Général
+        de: Allgemein
+        ja: 一般
+        ko: 일반
+        es: General
+      shortcuts:
+        - keys:
+            - Cmd
+            - C
+          description:
+            en: Copy
+            zh-CN: 复制
+            zh-TW: 拷貝
+            fr: Copier
+            de: Kopieren
+            ja: コピー
+            ko: 복사
+            es: Copiar
+        - keys:
+            - Cmd
+            - V
+          description:
+            en: Paste
+            zh-CN: 粘贴
+            zh-TW: 貼上
+            fr: Coller
+            de: Einsetzen
+            ja: ペースト
+            ko: 붙여넣기
+            es: Pegar
+        - keys:
+            - Cmd
+            - X
+          description:
+            en: Cut
+            zh-CN: 剪切
+            zh-TW: 剪下
+            fr: Couper
+            de: Ausschneiden
+            ja: カット
+            ko: 잘라내기
+            es: Cortar
+        - keys:
+            - Cmd
+            - Z
+          description:
+            en: Undo
+            zh-CN: 撤销
+            zh-TW: 還原
+            fr: Annuler
+            de: Widerrufen
+            ja: 取り消す
+            ko: 실행 취소
+            es: Deshacer
+        - keys:
+            - Cmd
+            - Shift
+            - Z
+          description:
+            en: Redo
+            zh-CN: 重做
+            zh-TW: 重做
+            fr: Rétablir
+            de: Wiederholen
+            ja: やり直す
+            ko: 다시 실행
+            es: Rehacer
+        - keys:
+            - Cmd
+            - A
+          description:
+            en: Select all
+            zh-CN: 全选
+            zh-TW: 全選
+            fr: Tout sélectionner
+            de: Alles auswählen
+            ja: すべてを選択
+            ko: 모두 선택
+            es: Seleccionar todo
+        - keys:
+            - Cmd
+            - S
+          description:
+            en: Save
+            zh-CN: 保存
+            zh-TW: 儲存
+            fr: Enregistrer
+            de: Sichern
+            ja: 保存
+            ko: 저장
+            es: Guardar
+        - keys:
+            - Cmd
+            - Q
+          description:
+            en: Quit application
+            zh-CN: 退出应用程序
+            zh-TW: 結束應用程式
+            fr: Quitter l’application
+            de: Programm beenden
+            ja: アプリケーションを終了
+            ko: 응용 프로그램 종료
+            es: Salir de la aplicación
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Close window
+            zh-CN: 关闭窗口
+            zh-TW: 關閉視窗
+            fr: Fermer la fenêtre
+            de: Fenster schließen
+            ja: ウインドウを閉じる
+            ko: 윈도우 닫기
+            es: Cerrar ventana
+        - keys:
+            - Cmd
+            - H
+          description:
+            en: Hide application
+            zh-CN: 隐藏应用程序
+            zh-TW: 隱藏應用程式
+            fr: Masquer l’application
+            de: Programm ausblenden
+            ja: アプリケーションを隠す
+            ko: 응용 프로그램 가리기
+            es: Ocultar aplicación
+        - keys:
+            - Cmd
+            - M
+          description:
+            en: Minimize window
+            zh-CN: 最小化窗口
+            zh-TW: 縮小視窗
+            fr: Réduire la fenêtre
+            de: Fenster minimieren
+            ja: ウインドウをしまう
+            ko: 윈도우 최소화
+            es: Minimizar ventana
+        - keys:
+            - Cmd
+            - Tab
+          description:
+            en: Switch between applications
+            zh-CN: 在应用程序之间切换
+            zh-TW: 在應用程式之間切換
+            fr: Basculer entre les applications
+            de: Zwischen Programmen wechseln
+            ja: アプリケーション間の切り替え
+            ko: 응용 프로그램 간 전환
+            es: Cambiar entre aplicaciones
+        - keys:
+            - Cmd
+            - '`'
+          description:
+            en: Switch windows of the same application
+            zh-CN: 在同一应用程序的窗口之间切换
+            zh-TW: 在同一應用程式的視窗之間切換
+            fr: Basculer entre les fenêtres de la même application
+            de: Zwischen Fenstern desselben Programms wechseln
+            ja: 同じアプリケーションのウインドウを切り替える
+            ko: 같은 응용 프로그램의 윈도우 간 전환
+            es: Cambiar entre ventanas de la misma aplicación
+        - keys:
+            - Cmd
+            - ','
+          description:
+            en: Open preferences
+            zh-CN: 打开偏好设置
+            zh-TW: 打開偏好設定
+            fr: Ouvrir les préférences
+            de: Einstellungen öffnen
+            ja: 環境設定を開く
+            ko: 환경설정 열기
+            es: Abrir preferencias
+        - keys:
+            - Cmd
+            - Shift
+            - 'N'
+          description:
+            en: New folder (in Finder) / New incognito window (in browsers)
+            zh-CN: 新建文件夹（访达中）/ 新建隐身窗口（浏览器中）
+            zh-TW: 新增檔案夾（Finder 中）/ 新增無痕視窗（瀏覽器中）
+            fr: Nouveau dossier (dans le Finder) / Nouvelle fenêtre de navigation privée (dans les navigateurs)
+            de: Neuer Ordner (im Finder) / Neues inkognito Fenster (in Browsern)
+            ja: 新規フォルダ（Finder）/ 新規シークレットウインドウ（ブラウザ）
+            ko: 새 폴더 (Finder) / 새 시크릿 창 (브라우저)
+            es: Nueva carpeta (en Finder) / Nueva ventana de incógnito (en navegadores)
+    - name:
+        en: Screenshots
+        zh-CN: 截屏
+        zh-TW: 螢幕截圖
+        fr: Captures d’écran
+        de: Bildschirmfotos
+        ja: スクリーンショット
+        ko: 스크린샷
+        es: Capturas de pantalla
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - '3'
+          description:
+            en: Capture entire screen
+            zh-CN: 捕捉整个屏幕
+            zh-TW: 擷取整個螢幕
+            fr: Capturer l’écran entier
+            de: Gesamten Bildschirm aufnehmen
+            ja: 画面全体をキャプチャ
+            ko: 전체 화면 캡처
+            es: Capturar toda la pantalla
+        - keys:
+            - Cmd
+            - Shift
+            - '4'
+          description:
+            en: Capture selected area
+            zh-CN: 捕捉所选区域
+            zh-TW: 擷取所選區域
+            fr: Capturer la zone sélectionnée
+            de: Ausgewählten Bereich aufnehmen
+            ja: 選択した範囲をキャプチャ
+            ko: 선택 영역 캡처
+            es: Capturar área seleccionada
+        - keys:
+            - Cmd
+            - Shift
+            - '4'
+            - Space
+          description:
+            en: Capture a specific window
+            zh-CN: 捕捉特定窗口
+            zh-TW: 擷取特定視窗
+            fr: Capturer une fenêtre spécifique
+            de: Bestimmtes Fenster aufnehmen
+            ja: 特定のウインドウをキャプチャ
+            ko: 특정 윈도우 캡처
+            es: Capturar una ventana específica
+        - keys:
+            - Cmd
+            - Shift
+            - '5'
+          description:
+            en: Open screenshot toolbar
+            zh-CN: 打开截屏工具栏
+            zh-TW: 打開螢幕截圖工具列
+            fr: Ouvrir la barre d’outils de capture d’écran
+            de: Bildschirmfoto-Symbolleiste öffnen
+            ja: スクリーンショットツールバーを開く
+            ko: 스크린샷 도구 막대 열기
+            es: Abrir barra de herramientas de capturas
+        - keys:
+            - Ctrl
+            - Cmd
+            - Shift
+            - '3'
+          description:
+            en: Capture entire screen to clipboard
+            zh-CN: 将整个屏幕捕捉到剪贴板
+            zh-TW: 將整個螢幕擷取到剪貼簿
+            fr: Capturer l’écran entier dans le presse-papiers
+            de: Gesamten Bildschirm in die Zwischenablage aufnehmen
+            ja: 画面全体をクリップボードにキャプチャ
+            ko: 전체 화면을 클립보드에 캡처
+            es: Capturar toda la pantalla al portapapeles
+        - keys:
+            - Ctrl
+            - Cmd
+            - Shift
+            - '4'
+          description:
+            en: Capture selected area to clipboard
+            zh-CN: 将所选区域捕捉到剪贴板
+            zh-TW: 將所選區域擷取到剪貼簿
+            fr: Capturer la zone sélectionnée dans le presse-papiers
+            de: Ausgewählten Bereich in die Zwischenablage aufnehmen
+            ja: 選択した範囲をクリップボードにキャプチャ
+            ko: 선택 영역을 클립보드에 캡처
+            es: Capturar área seleccionada al portapapeles
+        - keys:
+            - Cmd
+            - Shift
+            - '6'
+          description:
+            en: Capture Touch Bar (MacBook Pro with Touch Bar)
+            zh-CN: 捕捉触控栏（配备触控栏的 MacBook Pro）
+            zh-TW: 擷取觸控列（配備觸控列的 MacBook Pro）
+            fr: Capturer la Touch Bar (MacBook Pro avec Touch Bar)
+            de: Touch Bar aufnehmen (MacBook Pro mit Touch Bar)
+            ja: Touch Bar をキャプチャ（Touch Bar 搭載の MacBook Pro）
+            ko: Touch Bar 캡처 (Touch Bar 탑재 MacBook Pro)
+            es: Capturar Touch Bar (MacBook Pro con Touch Bar)
+        - keys:
+            - Ctrl
+            - Cmd
+            - Shift
+            - '4'
+            - Space
+          description:
+            en: Capture a specific window to clipboard
+            zh-CN: 将特定窗口捕捉到剪贴板
+            zh-TW: 將特定視窗擷取到剪貼簿
+            fr: Capturer une fenêtre spécifique dans le presse-papiers
+            de: Bestimmtes Fenster in die Zwischenablage aufnehmen
+            ja: 特定のウインドウをクリップボードにキャプチャ
+            ko: 특정 윈도우를 클립보드에 캡처
+            es: Capturar una ventana específica al portapapeles
+    - name:
+        en: Finder
+        zh-CN: 访达
+        zh-TW: Finder
+        fr: Finder
+        de: Finder
+        ja: Finder
+        ko: Finder
+        es: Finder
+      shortcuts:
+        - keys:
+            - Cmd
+            - 'N'
+          description:
+            en: New Finder window
+            zh-CN: 新建访达窗口
+            zh-TW: 新增 Finder 視窗
+            fr: Nouvelle fenêtre du Finder
+            de: Neues Finder-Fenster
+            ja: 新規 Finder ウインドウ
+            ko: 새 Finder 윈도우
+            es: Nueva ventana del Finder
+        - keys:
+            - Cmd
+            - Shift
+            - 'N'
+          description:
+            en: New folder
+            zh-CN: 新建文件夹
+            zh-TW: 新增檔案夾
+            fr: Nouveau dossier
+            de: Neuer Ordner
+            ja: 新規フォルダ
+            ko: 새 폴더
+            es: Nueva carpeta
+        - keys:
+            - Cmd
+            - Delete
+          description:
+            en: Move to Trash
+            zh-CN: 移到废纸篓
+            zh-TW: 丟到垃圾桶
+            fr: Placer dans la corbeille
+            de: In den Papierkorb legen
+            ja: ゴミ箱に入れる
+            ko: 휴지통으로 이동
+            es: Mover a la papelera
+        - keys:
+            - Cmd
+            - Shift
+            - Delete
+          description:
+            en: Empty Trash
+            zh-CN: 清倒废纸篓
+            zh-TW: 清空垃圾桶
+            fr: Vider la corbeille
+            de: Papierkorb leeren
+            ja: ゴミ箱を空にする
+            ko: 휴지통 비우기
+            es: Vaciar papelera
+        - keys:
+            - Cmd
+            - I
+          description:
+            en: Get info
+            zh-CN: 显示简介
+            zh-TW: 取得資訊
+            fr: Lire les informations
+            de: Informationen einblenden
+            ja: 情報を見る
+            ko: 정보 가져오기
+            es: Obtener información
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Duplicate selected item
+            zh-CN: 复制所选项
+            zh-TW: 複製所選項目
+            fr: Dupliquer l’élément sélectionné
+            de: Ausgewähltes Objekt duplizieren
+            ja: 選択した項目を複製
+            ko: 선택한 항목 복제
+            es: Duplicar el elemento seleccionado
+        - keys:
+            - Cmd
+            - F
+          description:
+            en: Find
+            zh-CN: 查找
+            zh-TW: 尋找
+            fr: Rechercher
+            de: Suchen
+            ja: 検索
+            ko: 찾기
+            es: Buscar
+        - keys:
+            - Cmd
+            - Option
+            - L
+          description:
+            en: Open Downloads folder
+            zh-CN: 打开下载文件夹
+            zh-TW: 打開下載項目檔案夾
+            fr: Ouvrir le dossier Téléchargements
+            de: Downloads-Ordner öffnen
+            ja: ダウンロードフォルダを開く
+            ko: 다운로드 폴더 열기
+            es: Abrir carpeta de Descargas
+        - keys:
+            - Cmd
+            - Up
+          description:
+            en: Go to parent folder
+            zh-CN: 前往上层文件夹
+            zh-TW: 前往上層檔案夾
+            fr: Aller au dossier parent
+            de: Zum übergeordneten Ordner wechseln
+            ja: 親フォルダに移動
+            ko: 상위 폴더로 이동
+            es: Ir a la carpeta superior
+        - keys:
+            - Cmd
+            - Down
+          description:
+            en: Open selected item
+            zh-CN: 打开所选项
+            zh-TW: 打開所選項目
+            fr: Ouvrir l’élément sélectionné
+            de: Ausgewähltes Objekt öffnen
+            ja: 選択した項目を開く
+            ko: 선택한 항목 열기
+            es: Abrir el elemento seleccionado
+        - keys:
+            - Cmd
+            - '1'
+          description:
+            en: View as icons
+            zh-CN: 以图标方式查看
+            zh-TW: 以圖像方式檢視
+            fr: Présentation par icônes
+            de: Symboldarstellung
+            ja: アイコン表示
+            ko: 아이콘으로 보기
+            es: Ver como iconos
+        - keys:
+            - Cmd
+            - '2'
+          description:
+            en: View as list
+            zh-CN: 以列表方式查看
+            zh-TW: 以列表方式檢視
+            fr: Présentation par liste
+            de: Listendarstellung
+            ja: リスト表示
+            ko: 목록으로 보기
+            es: Ver como lista
+        - keys:
+            - Cmd
+            - '3'
+          description:
+            en: View as columns
+            zh-CN: 以分栏方式查看
+            zh-TW: 以直欄方式檢視
+            fr: Présentation par colonnes
+            de: Spaltendarstellung
+            ja: カラム表示
+            ko: 칼럼으로 보기
+            es: Ver como columnas
+        - keys:
+            - Cmd
+            - '4'
+          description:
+            en: View as gallery
+            zh-CN: 以画廊方式查看
+            zh-TW: 以圖庫方式檢視
+            fr: Présentation par galerie
+            de: Galeriedarstellung
+            ja: ギャラリー表示
+            ko: 갤러리로 보기
+            es: Ver como galería
+        - keys:
+            - Space
+          description:
+            en: Quick Look (preview selected file)
+            zh-CN: 快速查看（预览所选文件）
+            zh-TW: 快速查看（預覽所選檔案）
+            fr: Coup d’œil (aperçu du fichier sélectionné)
+            de: Übersicht (ausgewählte Datei in der Vorschau anzeigen)
+            ja: クイックルック（選択したファイルをプレビュー）
+            ko: 훑어보기 (선택한 파일 미리보기)
+            es: Vista rápida (previsualizar archivo seleccionado)
+        - keys:
+            - Cmd
+            - Shift
+            - .
+          description:
+            en: Show hidden files
+            zh-CN: 显示隐藏文件
+            zh-TW: 顯示隱藏檔案
+            fr: Afficher les fichiers masqués
+            de: Versteckte Dateien anzeigen
+            ja: 隠しファイルを表示
+            ko: 숨겨진 파일 표시
+            es: Mostrar archivos ocultos
+    - name:
+        en: Window Management
+        zh-CN: 窗口管理
+        zh-TW: 視窗管理
+        fr: Gestion des fenêtres
+        de: Fensterverwaltung
+        ja: ウインドウ管理
+        ko: 윈도우 관리
+        es: Gestión de ventanas
+      shortcuts:
+        - keys:
+            - Ctrl
+            - Up
+          description:
+            en: Mission Control
+            zh-CN: 调度中心
+            zh-TW: Mission Control
+            fr: Mission Control
+            de: Mission Control
+            ja: Mission Control
+            ko: Mission Control
+            es: Mission Control
+        - keys:
+            - Ctrl
+            - Down
+          description:
+            en: App Exposé
+            zh-CN: 应用程序窗口
+            zh-TW: App Exposé
+            fr: App Exposé
+            de: App-Exposé
+            ja: App Exposé
+            ko: App Exposé
+            es: App Exposé
+        - keys:
+            - Ctrl
+            - Left
+          description:
+            en: Switch to left desktop space
+            zh-CN: 切换到左侧桌面空间
+            zh-TW: 切換到左側桌面空間
+            fr: Basculer vers l’espace de bureau à gauche
+            de: Zum linken Schreibtisch wechseln
+            ja: 左のデスクトップスペースに切り替え
+            ko: 왼쪽 데스크탑 공간으로 전환
+            es: Cambiar al espacio de escritorio de la izquierda
+        - keys:
+            - Ctrl
+            - Right
+          description:
+            en: Switch to right desktop space
+            zh-CN: 切换到右侧桌面空间
+            zh-TW: 切換到右側桌面空間
+            fr: Basculer vers l’espace de bureau à droite
+            de: Zum rechten Schreibtisch wechseln
+            ja: 右のデスクトップスペースに切り替え
+            ko: 오른쪽 데스크탑 공간으로 전환
+            es: Cambiar al espacio de escritorio de la derecha
+        - keys:
+            - F11
+          description:
+            en: Show desktop
+            zh-CN: 显示桌面
+            zh-TW: 顯示桌面
+            fr: Afficher le bureau
+            de: Schreibtisch anzeigen
+            ja: デスクトップを表示
+            ko: 데스크탑 보기
+            es: Mostrar escritorio
+        - keys:
+            - Cmd
+            - Ctrl
+            - F
+          description:
+            en: Toggle fullscreen
+            zh-CN: 切换全屏
+            zh-TW: 切換全螢幕
+            fr: Basculer en plein écran
+            de: Vollbild umschalten
+            ja: フルスクリーンを切り替え
+            ko: 전체 화면 전환
+            es: Alternar pantalla completa
+        - keys:
+            - Cmd
+            - Option
+            - H
+          description:
+            en: Hide all other applications
+            zh-CN: 隐藏所有其他应用程序
+            zh-TW: 隱藏所有其他應用程式
+            fr: Masquer toutes les autres applications
+            de: Alle anderen Programme ausblenden
+            ja: 他のすべてのアプリケーションを隠す
+            ko: 다른 모든 응용 프로그램 가리기
+            es: Ocultar todas las otras aplicaciones
+        - keys:
+            - Cmd
+            - Option
+            - M
+          description:
+            en: Minimize all windows of front app
+            zh-CN: 最小化最前端应用的所有窗口
+            zh-TW: 縮小最前端應用程式的所有視窗
+            fr: Réduire toutes les fenêtres de l’application au premier plan
+            de: Alle Fenster des vordersten Programms minimieren
+            ja: 最前面のアプリのすべてのウインドウをしまう
+            ko: 최전면 앱의 모든 윈도우 최소화
+            es: Minimizar todas las ventanas de la aplicación en primer plano
+        - keys:
+            - Cmd
+            - Option
+            - D
+          description:
+            en: Show or hide the Dock
+            zh-CN: 显示或隐藏程序坞
+            zh-TW: 顯示或隱藏 Dock
+            fr: Afficher ou masquer le Dock
+            de: Dock ein-/ausblenden
+            ja: Dock の表示/非表示
+            ko: Dock 표시 또는 가리기
+            es: Mostrar u ocultar el Dock
+        - keys:
+            - Cmd
+            - Ctrl
+            - Q
+          description:
+            en: Lock screen
+            zh-CN: 锁定屏幕
+            zh-TW: 鎖定螢幕
+            fr: Verrouiller l’écran
+            de: Bildschirm sperren
+            ja: 画面をロック
+            ko: 화면 잠금
+            es: Bloquear pantalla
+        - keys:
+            - Ctrl
+            - Cmd
+            - Space
+          description:
+            en: Open emoji and symbols picker
+            zh-CN: 打开表情符号和符号选择器
+            zh-TW: 打開表情符號和符號選擇器
+            fr: Ouvrir le sélecteur d’émoji et de symboles
+            de: Emoji- und Symbolauswahl öffnen
+            ja: 絵文字と記号ピッカーを開く
+            ko: 이모지 및 기호 선택기 열기
+            es: Abrir selector de emojis y símbolos
+    - name:
+        en: Spotlight & System
+        zh-CN: 聚焦与系统
+        zh-TW: Spotlight 與系統
+        fr: Spotlight et système
+        de: Spotlight & System
+        ja: Spotlight とシステム
+        ko: Spotlight 및 시스템
+        es: Spotlight y sistema
+      shortcuts:
+        - keys:
+            - Cmd
+            - Space
+          description:
+            en: Open Spotlight search
+            zh-CN: 打开聚焦搜索
+            zh-TW: 打開 Spotlight 搜尋
+            fr: Ouvrir la recherche Spotlight
+            de: Spotlight-Suche öffnen
+            ja: Spotlight 検索を開く
+            ko: Spotlight 검색 열기
+            es: Abrir búsqueda de Spotlight
+        - keys:
+            - Cmd
+            - Option
+            - Esc
+          description:
+            en: Force quit application
+            zh-CN: 强制退出应用程序
+            zh-TW: 強制結束應用程式
+            fr: Forcer la fermeture d’une application
+            de: Sofort beenden
+            ja: アプリケーションの強制終了
+            ko: 응용 프로그램 강제 종료
+            es: Forzar cierre de aplicación
+        - keys:
+            - Cmd
+            - Shift
+            - Q
+          description:
+            en: Log out
+            zh-CN: 注销
+            zh-TW: 登出
+            fr: Se déconnecter
+            de: Abmelden
+            ja: ログアウト
+            ko: 로그아웃
+            es: Cerrar sesión
+        - keys:
+            - Ctrl
+            - Cmd
+            - Q
+          description:
+            en: Lock screen
+            zh-CN: 锁定屏幕
+            zh-TW: 鎖定螢幕
+            fr: Verrouiller l’écran
+            de: Bildschirm sperren
+            ja: 画面をロック
+            ko: 화면 잠금
+            es: Bloquear pantalla
+        - keys:
+            - Ctrl
+            - Cmd
+            - Space
+          description:
+            en: Open emoji and symbols picker
+            zh-CN: 打开表情符号和符号选择器
+            zh-TW: 打開表情符號和符號選擇器
+            fr: Ouvrir le sélecteur d’émoji et de symboles
+            de: Emoji- und Symbolauswahl öffnen
+            ja: 絵文字と記号ピッカーを開く
+            ko: 이모지 및 기호 선택기 열기
+            es: Abrir selector de emojis y símbolos
+        - keys:
+            - Ctrl
+            - Cmd
+            - Eject
+          description:
+            en: Quit all apps and restart
+            zh-CN: 退出所有应用并重新启动
+            zh-TW: 結束所有應用程式並重新啟動
+            fr: Quitter toutes les apps et redémarrer
+            de: Alle Programme beenden und neu starten
+            ja: すべてのアプリを終了して再起動
+            ko: 모든 앱을 종료하고 재시동
+            es: Cerrar todas las apps y reiniciar
+        - keys:
+            - Ctrl
+            - Shift
+            - Eject
+          description:
+            en: Put displays to sleep
+            zh-CN: 将显示器置于睡眠状态
+            zh-TW: 將顯示器置於睡眠狀態
+            fr: Mettre les écrans en veille
+            de: Bildschirme in den Ruhezustand versetzen
+            ja: ディスプレイをスリープ状態にする
+            ko: 디스플레이 잠자기
+            es: Poner pantallas en reposo
+        - keys:
+            - Cmd
+            - Option
+            - Eject
+          description:
+            en: Put computer to sleep
+            zh-CN: 将电脑置于睡眠状态
+            zh-TW: 將電腦置於睡眠狀態
+            fr: Mettre l’ordinateur en veille
+            de: Computer in den Ruhezustand versetzen
+            ja: コンピュータをスリープ状態にする
+            ko: 컴퓨터 잠자기
+            es: Poner el ordenador en reposo
+        - keys:
+            - Cmd
+            - Shift
+            - Option
+            - Q
+          description:
+            en: Log out immediately without confirmation
+            zh-CN: 立即注销且不确认
+            zh-TW: 立即登出且不確認
+            fr: Se déconnecter immédiatement sans confirmation
+            de: Sofort abmelden ohne Bestätigung
+            ja: 確認なしで即座にログアウト
+            ko: 확인 없이 즉시 로그아웃
+            es: Cerrar sesión inmediatamente sin confirmación
+        - keys:
+            - Cmd
+            - P
+          description:
+            en: Print
+            zh-CN: 打印
+            zh-TW: 列印
+            fr: Imprimer
+            de: Drucken
+            ja: プリント
+            ko: 프린트
+            es: Imprimir
+        - keys:
+            - Cmd
+            - Option
+            - Power
+          description:
+            en: Put Mac to sleep
+            zh-CN: 使 Mac 进入睡眠状态
+            zh-TW: 使 Mac 進入睡眠狀態
+            fr: Mettre le Mac en veille
+            de: Mac in den Ruhezustand versetzen
+            ja: Mac をスリープ状態にする
+            ko: Mac 잠자기
+            es: Poner el Mac en reposo
+    - name:
+        en: Text Editing (System-wide)
+        zh-CN: 文本编辑（系统范围）
+        zh-TW: 文字編輯（系統範圍）
+        fr: Édition de texte (système entier)
+        de: Textbearbeitung (systemweit)
+        ja: テキスト編集（システム全体）
+        ko: 텍스트 편집 (시스템 전체)
+        es: Edición de texto (todo el sistema)
+      shortcuts:
+        - keys:
+            - Ctrl
+            - A
+          description:
+            en: Move to beginning of line
+            zh-CN: 移动到行首
+            zh-TW: 移至行首
+            fr: Aller au début de la ligne
+            de: Zum Zeilenanfang gehen
+            ja: 行の先頭に移動
+            ko: 줄의 시작으로 이동
+            es: Mover al inicio de la línea
+        - keys:
+            - Ctrl
+            - E
+          description:
+            en: Move to end of line
+            zh-CN: 移动到行尾
+            zh-TW: 移至行尾
+            fr: Aller à la fin de la ligne
+            de: Zum Zeilenende gehen
+            ja: 行の末尾に移動
+            ko: 줄의 끝으로 이동
+            es: Mover al final de la línea
+        - keys:
+            - Ctrl
+            - F
+          description:
+            en: Move forward one character
+            zh-CN: 向前移动一个字符
+            zh-TW: 向前移動一個字元
+            fr: Avancer d’un caractère
+            de: Ein Zeichen vorwärts bewegen
+            ja: 1 文字前に移動
+            ko: 한 글자 앞으로 이동
+            es: Avanzar un carácter
+        - keys:
+            - Ctrl
+            - B
+          description:
+            en: Move backward one character
+            zh-CN: 向后移动一个字符
+            zh-TW: 向後移動一個字元
+            fr: Reculer d’un caractère
+            de: Ein Zeichen rückwärts bewegen
+            ja: 1 文字後ろに移動
+            ko: 한 글자 뒤로 이동
+            es: Retroceder un carácter
+        - keys:
+            - Ctrl
+            - D
+          description:
+            en: Delete character in front of cursor
+            zh-CN: 删除光标前方的字符
+            zh-TW: 刪除游標前方的字元
+            fr: Supprimer le caractère devant le curseur
+            de: Zeichen vor dem Cursor löschen
+            ja: カーソルの前の文字を削除
+            ko: 커서 앞의 문자 삭제
+            es: Eliminar carácter delante del cursor
+        - keys:
+            - Ctrl
+            - H
+          description:
+            en: Delete character behind cursor (same as Delete key)
+            zh-CN: 删除光标后方的字符（与 Delete 键相同）
+            zh-TW: 刪除游標後方的字元（與 Delete 鍵相同）
+            fr: Supprimer le caractère derrière le curseur (identique à la touche Supprimer)
+            de: Zeichen hinter dem Cursor löschen (wie Entf-Taste)
+            ja: カーソルの後ろの文字を削除（Delete キーと同じ）
+            ko: 커서 뒤의 문자 삭제 (Delete 키와 동일)
+            es: Eliminar carácter detrás del cursor (igual que la tecla Suprimir)
+        - keys:
+            - Ctrl
+            - K
+          description:
+            en: Delete from cursor to end of line
+            zh-CN: 从光标删除到行尾
+            zh-TW: 從游標刪除到行尾
+            fr: Supprimer du curseur à la fin de la ligne
+            de: Vom Cursor bis zum Zeilenende löschen
+            ja: カーソルから行末まで削除
+            ko: 커서에서 줄 끝까지 삭제
+            es: Eliminar desde el cursor hasta el final de la línea
+        - keys:
+            - Ctrl
+            - 'N'
+          description:
+            en: Move down one line
+            zh-CN: 下移一行
+            zh-TW: 下移一行
+            fr: Descendre d'une ligne
+            de: Eine Zeile nach unten
+            ja: 1 行下に移動
+            ko: 한 줄 아래로 이동
+            es: Bajar una línea
+        - keys:
+            - Ctrl
+            - P
+          description:
+            en: Move up one line
+            zh-CN: 上移一行
+            zh-TW: 上移一行
+            fr: Monter d'une ligne
+            de: Eine Zeile nach oben
+            ja: 1 行上に移動
+            ko: 한 줄 위로 이동
+            es: Subir una línea
+        - keys:
+            - Option
+            - Delete
+          description:
+            en: Delete word before cursor
+            zh-CN: 删除光标前的单词
+            zh-TW: 刪除游標前的單字
+            fr: Supprimer le mot avant le curseur
+            de: Wort vor dem Cursor löschen
+            ja: カーソルの前の単語を削除
+            ko: 커서 앞의 단어 삭제
+            es: Eliminar palabra antes del cursor
+        - keys:
+            - Cmd
+            - Delete
+          description:
+            en: Delete to beginning of line
+            zh-CN: 删除到行首
+            zh-TW: 刪除到行首
+            fr: Supprimer jusqu’au début de la ligne
+            de: Bis zum Zeilenanfang löschen
+            ja: 行の先頭まで削除
+            ko: 줄의 시작까지 삭제
+            es: Eliminar hasta el inicio de la línea
+        - keys:
+            - Fn
+            - Delete
+          description:
+            en: Forward delete
+            zh-CN: 向前删除
+            zh-TW: 向前刪除
+            fr: Supprimer vers l'avant
+            de: Vorwärts löschen
+            ja: 前方削除
+            ko: 앞으로 삭제
+            es: Eliminar hacia adelante
+        - keys:
+            - Fn
+            - Up
+          description:
+            en: Page Up
+            zh-CN: 向上翻页
+            zh-TW: 向上翻頁
+            fr: Page vers le haut
+            de: Seite nach oben
+            ja: ページアップ
+            ko: 페이지 위로
+            es: Página arriba
+        - keys:
+            - Fn
+            - Down
+          description:
+            en: Page Down
+            zh-CN: 向下翻页
+            zh-TW: 向下翻頁
+            fr: Page vers le bas
+            de: Seite nach unten
+            ja: ページダウン
+            ko: 페이지 아래로
+            es: Página abajo
+        - keys:
+            - Fn
+            - Left
+          description:
+            en: Scroll to beginning of document (Home)
+            zh-CN: 滚动到文档开头（Home）
+            zh-TW: 捲動到文件開頭（Home）
+            fr: Défiler jusqu’au début du document (Accueil)
+            de: Zum Dokumentanfang scrollen (Pos1)
+            ja: 書類の先頭にスクロール（Home）
+            ko: 문서의 시작으로 스크롤 (Home)
+            es: Desplazar al inicio del documento (Inicio)
+        - keys:
+            - Fn
+            - Right
+          description:
+            en: Scroll to end of document (End)
+            zh-CN: 滚动到文档末尾（End）
+            zh-TW: 捲動到文件結尾（End）
+            fr: Défiler jusqu’à la fin du document (Fin)
+            de: Zum Dokumentende scrollen (Ende)
+            ja: 書類の末尾にスクロール（End）
+            ko: 문서의 끝으로 스크롤 (End)
+            es: Desplazar al final del documento (Fin)
+- app: VSCode (Default)
+  icon: vscode
+  groups:
+    - name:
+        en: General
+        zh-CN: 常规
+        zh-TW: 一般
+        fr: Général
+        de: Allgemein
+        ja: 一般
+        ko: 일반
+        es: General
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - P
+          description:
+            en: Command Palette
+            zh-CN: 命令面板
+            zh-TW: 命令面板
+            fr: Palette de commandes
+            de: Befehlspalette
+            ja: コマンドパレット
+            ko: 명령 팔레트
+            es: Paleta de comandos
+        - keys:
+            - Cmd
+            - P
+          description:
+            en: Quick Open
+            zh-CN: 快速打开
+            zh-TW: 快速開啟
+            fr: Ouverture rapide
+            de: Schnellöffnen
+            ja: クイックオープン
+            ko: 빠른 열기
+            es: Apertura rápida
+        - keys:
+            - Cmd
+            - ','
+          description:
+            en: Open Settings
+            zh-CN: 打开设置
+            zh-TW: 開啟設定
+            fr: Ouvrir les paramètres
+            de: Einstellungen öffnen
+            ja: 設定を開く
+            ko: 설정 열기
+            es: Abrir ajustes
+        - keys:
+            - Cmd
+            - K
+            - Cmd
+            - S
+          description:
+            en: Keyboard Shortcuts
+            zh-CN: 键盘快捷键
+            zh-TW: 鍵盤快速鍵
+            fr: Raccourcis clavier
+            de: Tastaturkürzel
+            ja: キーボードショートカット
+            ko: 키보드 단축키
+            es: Atajos de teclado
+        - keys:
+            - Cmd
+            - Shift
+            - 'N'
+          description:
+            en: New Window
+            zh-CN: 新建窗口
+            zh-TW: 新增視窗
+            fr: Nouvelle fenêtre
+            de: Neues Fenster
+            ja: 新しいウィンドウ
+            ko: 새 창
+            es: Nueva ventana
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Close Editor
+            zh-CN: 关闭编辑器
+            zh-TW: 關閉編輯器
+            fr: Fermer l'éditeur
+            de: Editor schließen
+            ja: エディターを閉じる
+            ko: 편집기 닫기
+            es: Cerrar editor
+        - keys:
+            - Cmd
+            - K
+            - F
+          description:
+            en: Close Folder
+            zh-CN: 关闭文件夹
+            zh-TW: 關閉資料夾
+            fr: Fermer le dossier
+            de: Ordner schließen
+            ja: フォルダーを閉じる
+            ko: 폴더 닫기
+            es: Cerrar carpeta
+        - keys:
+            - Cmd
+            - \
+          description:
+            en: Split Editor
+            zh-CN: 拆分编辑器
+            zh-TW: 分割編輯器
+            fr: Diviser l'éditeur
+            de: Editor teilen
+            ja: エディターを分割
+            ko: 편집기 분할
+            es: Dividir editor
+    - name:
+        en: Editing
+        zh-CN: 编辑
+        zh-TW: 編輯
+        fr: Édition
+        de: Bearbeitung
+        ja: 編集
+        ko: 편집
+        es: Edición
+      shortcuts:
+        - keys:
+            - Cmd
+            - X
+          description:
+            en: Cut Line
+            zh-CN: 剪切行
+            zh-TW: 剪下行
+            fr: Couper la ligne
+            de: Zeile ausschneiden
+            ja: 行を切り取り
+            ko: 줄 잘라내기
+            es: Cortar línea
+        - keys:
+            - Cmd
+            - C
+          description:
+            en: Copy Line
+            zh-CN: 复制行
+            zh-TW: 複製行
+            fr: Copier la ligne
+            de: Zeile kopieren
+            ja: 行をコピー
+            ko: 줄 복사
+            es: Copiar línea
+        - keys:
+            - Option
+            - Up
+          description:
+            en: Move Line Up
+            zh-CN: 向上移动行
+            zh-TW: 向上移動行
+            fr: Déplacer la ligne vers le haut
+            de: Zeile nach oben verschieben
+            ja: 行を上に移動
+            ko: 줄을 위로 이동
+            es: Mover línea hacia arriba
+        - keys:
+            - Option
+            - Down
+          description:
+            en: Move Line Down
+            zh-CN: 向下移动行
+            zh-TW: 向下移動行
+            fr: Déplacer la ligne vers le bas
+            de: Zeile nach unten verschieben
+            ja: 行を下に移動
+            ko: 줄을 아래로 이동
+            es: Mover línea hacia abajo
+        - keys:
+            - Shift
+            - Option
+            - Up
+          description:
+            en: Copy Line Up
+            zh-CN: 向上复制行
+            zh-TW: 向上複製行
+            fr: Copier la ligne vers le haut
+            de: Zeile nach oben kopieren
+            ja: 行を上にコピー
+            ko: 줄을 위로 복사
+            es: Copiar línea hacia arriba
+        - keys:
+            - Shift
+            - Option
+            - Down
+          description:
+            en: Copy Line Down
+            zh-CN: 向下复制行
+            zh-TW: 向下複製行
+            fr: Copier la ligne vers le bas
+            de: Zeile nach unten kopieren
+            ja: 行を下にコピー
+            ko: 줄을 아래로 복사
+            es: Copiar línea hacia abajo
+        - keys:
+            - Cmd
+            - Shift
+            - K
+          description:
+            en: Delete Line
+            zh-CN: 删除行
+            zh-TW: 刪除行
+            fr: Supprimer la ligne
+            de: Zeile löschen
+            ja: 行を削除
+            ko: 줄 삭제
+            es: Eliminar línea
+        - keys:
+            - Cmd
+            - Enter
+          description:
+            en: Insert Line Below
+            zh-CN: 在下方插入行
+            zh-TW: 在下方插入行
+            fr: Insérer une ligne en dessous
+            de: Zeile darunter einfügen
+            ja: 下に行を挿入
+            ko: 아래에 줄 삽입
+            es: Insertar línea debajo
+        - keys:
+            - Cmd
+            - Shift
+            - Enter
+          description:
+            en: Insert Line Above
+            zh-CN: 在上方插入行
+            zh-TW: 在上方插入行
+            fr: Insérer une ligne au-dessus
+            de: Zeile darüber einfügen
+            ja: 上に行を挿入
+            ko: 위에 줄 삽입
+            es: Insertar línea encima
+        - keys:
+            - Cmd
+            - Shift
+            - \
+          description:
+            en: Jump to Matching Bracket
+            zh-CN: 跳转到匹配的括号
+            zh-TW: 跳至對應的括號
+            fr: Aller au crochet correspondant
+            de: Zur passenden Klammer springen
+            ja: 対応する括弧に移動
+            ko: 일치하는 괄호로 이동
+            es: Ir al paréntesis correspondiente
+        - keys:
+            - Cmd
+            - ']'
+          description:
+            en: Indent Line
+            zh-CN: 增加缩进
+            zh-TW: 增加縮排
+            fr: Indenter la ligne
+            de: Zeile einrücken
+            ja: 行をインデント
+            ko: 줄 들여쓰기
+            es: Aumentar sangría
+        - keys:
+            - Cmd
+            - '['
+          description:
+            en: Outdent Line
+            zh-CN: 减少缩进
+            zh-TW: 減少縮排
+            fr: Désindenter la ligne
+            de: Zeileneinrückung verringern
+            ja: 行のインデントを解除
+            ko: 줄 내어쓰기
+            es: Reducir sangría
+        - keys:
+            - Cmd
+            - /
+          description:
+            en: Toggle Line Comment
+            zh-CN: 切换行注释
+            zh-TW: 切換行註解
+            fr: Basculer le commentaire de ligne
+            de: Zeilenkommentar umschalten
+            ja: 行コメントの切り替え
+            ko: 줄 주석 토글
+            es: Alternar comentario de línea
+        - keys:
+            - Shift
+            - Option
+            - A
+          description:
+            en: Toggle Block Comment
+            zh-CN: 切换块注释
+            zh-TW: 切換區塊註解
+            fr: Basculer le commentaire de bloc
+            de: Blockkommentar umschalten
+            ja: ブロックコメントの切り替え
+            ko: 블록 주석 토글
+            es: Alternar comentario de bloque
+        - keys:
+            - Option
+            - Z
+          description:
+            en: Toggle Word Wrap
+            zh-CN: 切换自动换行
+            zh-TW: 切換自動換行
+            fr: Basculer le retour automatique
+            de: Zeilenumbruch umschalten
+            ja: ワードラップの切り替え
+            ko: 자동 줄 바꿈 토글
+            es: Alternar ajuste de línea
+    - name:
+        en: Navigation
+        zh-CN: 导航
+        zh-TW: 導覽
+        fr: Navigation
+        de: Navigation
+        ja: ナビゲーション
+        ko: 탐색
+        es: Navegación
+      shortcuts:
+        - keys:
+            - Ctrl
+            - G
+          description:
+            en: Go to Line
+            zh-CN: 转到行
+            zh-TW: 前往行
+            fr: Aller à la ligne
+            de: Gehe zu Zeile
+            ja: 行に移動
+            ko: 줄로 이동
+            es: Ir a la línea
+        - keys:
+            - Cmd
+            - P
+          description:
+            en: Go to File
+            zh-CN: 转到文件
+            zh-TW: 前往檔案
+            fr: Aller au fichier
+            de: Gehe zu Datei
+            ja: ファイルに移動
+            ko: 파일로 이동
+            es: Ir al archivo
+        - keys:
+            - Cmd
+            - Shift
+            - O
+          description:
+            en: Go to Symbol
+            zh-CN: 转到符号
+            zh-TW: 前往符號
+            fr: Aller au symbole
+            de: Gehe zu Symbol
+            ja: シンボルに移動
+            ko: 기호로 이동
+            es: Ir al símbolo
+        - keys:
+            - Cmd
+            - Shift
+            - M
+          description:
+            en: Show Problems Panel
+            zh-CN: 显示问题面板
+            zh-TW: 顯示問題面板
+            fr: Afficher le panneau des problèmes
+            de: Probleme anzeigen
+            ja: 問題パネルを表示
+            ko: 문제 패널 표시
+            es: Mostrar panel de problemas
+        - keys:
+            - F8
+          description:
+            en: Go to Next Error or Warning
+            zh-CN: 转到下一个错误或警告
+            zh-TW: 前往下一個錯誤或警告
+            fr: Aller à l'erreur ou avertissement suivant
+            de: Zum nächsten Fehler oder Warnung
+            ja: 次のエラーまたは警告に移動
+            ko: 다음 오류 또는 경고로 이동
+            es: Ir al siguiente error o advertencia
+        - keys:
+            - Ctrl
+            - Tab
+          description:
+            en: Switch Between Open Editors
+            zh-CN: 在打开的编辑器之间切换
+            zh-TW: 在開啟的編輯器之間切換
+            fr: Basculer entre les éditeurs ouverts
+            de: Zwischen offenen Editoren wechseln
+            ja: 開いているエディター間を切り替え
+            ko: 열린 편집기 간 전환
+            es: Cambiar entre editores abiertos
+        - keys:
+            - Cmd
+            - Shift
+            - E
+          description:
+            en: Show Explorer
+            zh-CN: 显示资源管理器
+            zh-TW: 顯示檔案總管
+            fr: Afficher l'explorateur
+            de: Explorer anzeigen
+            ja: エクスプローラーを表示
+            ko: 탐색기 표시
+            es: Mostrar explorador
+        - keys:
+            - Cmd
+            - Shift
+            - F
+          description:
+            en: Show Search
+            zh-CN: 显示搜索
+            zh-TW: 顯示搜尋
+            fr: Afficher la recherche
+            de: Suche anzeigen
+            ja: 検索を表示
+            ko: 검색 표시
+            es: Mostrar búsqueda
+        - keys:
+            - Cmd
+            - Shift
+            - G
+          description:
+            en: Show Source Control
+            zh-CN: 显示源代码管理
+            zh-TW: 顯示原始碼控制
+            fr: Afficher le contrôle de code source
+            de: Quellcodeverwaltung anzeigen
+            ja: ソース管理を表示
+            ko: 소스 제어 표시
+            es: Mostrar control de código fuente
+        - keys:
+            - Cmd
+            - Shift
+            - D
+          description:
+            en: Show Debug
+            zh-CN: 显示调试
+            zh-TW: 顯示偵錯
+            fr: Afficher le débogage
+            de: Debuggen anzeigen
+            ja: デバッグを表示
+            ko: 디버그 표시
+            es: Mostrar depuración
+        - keys:
+            - Cmd
+            - Shift
+            - X
+          description:
+            en: Show Extensions
+            zh-CN: 显示扩展
+            zh-TW: 顯示擴充功能
+            fr: Afficher les extensions
+            de: Erweiterungen anzeigen
+            ja: 拡張機能を表示
+            ko: 확장 표시
+            es: Mostrar extensiones
+        - keys:
+            - Cmd
+            - B
+          description:
+            en: Toggle Sidebar
+            zh-CN: 切换侧栏
+            zh-TW: 切換側邊欄
+            fr: Basculer la barre latérale
+            de: Seitenleiste umschalten
+            ja: サイドバーの切り替え
+            ko: 사이드바 토글
+            es: Alternar barra lateral
+        - keys:
+            - Ctrl
+            - '`'
+          description:
+            en: Toggle Terminal
+            zh-CN: 切换终端
+            zh-TW: 切換終端機
+            fr: Basculer le terminal
+            de: Terminal umschalten
+            ja: ターミナルの切り替え
+            ko: 터미널 토글
+            es: Alternar terminal
+        - keys:
+            - Cmd
+            - J
+          description:
+            en: Toggle Panel
+            zh-CN: 切换面板
+            zh-TW: 切換面板
+            fr: Basculer le panneau
+            de: Panel umschalten
+            ja: パネルの切り替え
+            ko: 패널 토글
+            es: Alternar panel
+    - name:
+        en: Multi-cursor & Selection
+        zh-CN: 多光标与选择
+        zh-TW: 多游標與選取
+        fr: Multi-curseur et sélection
+        de: Mehrfachcursor und Auswahl
+        ja: マルチカーソルと選択
+        ko: 다중 커서 및 선택
+        es: Multi-cursor y selección
+      shortcuts:
+        - keys:
+            - Option
+            - Click
+          description:
+            en: Insert Cursor
+            zh-CN: 插入光标
+            zh-TW: 插入游標
+            fr: Insérer un curseur
+            de: Cursor einfügen
+            ja: カーソルを挿入
+            ko: 커서 삽입
+            es: Insertar cursor
+        - keys:
+            - Cmd
+            - Option
+            - Up
+          description:
+            en: Add Cursor Above
+            zh-CN: 在上方添加光标
+            zh-TW: 在上方新增游標
+            fr: Ajouter un curseur au-dessus
+            de: Cursor darüber hinzufügen
+            ja: 上にカーソルを追加
+            ko: 위에 커서 추가
+            es: Añadir cursor arriba
+        - keys:
+            - Cmd
+            - Option
+            - Down
+          description:
+            en: Add Cursor Below
+            zh-CN: 在下方添加光标
+            zh-TW: 在下方新增游標
+            fr: Ajouter un curseur en dessous
+            de: Cursor darunter hinzufügen
+            ja: 下にカーソルを追加
+            ko: 아래에 커서 추가
+            es: Añadir cursor abajo
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Select Next Occurrence
+            zh-CN: 选择下一个匹配项
+            zh-TW: 選取下一個相符項目
+            fr: Sélectionner l'occurrence suivante
+            de: Nächstes Vorkommen auswählen
+            ja: 次の出現箇所を選択
+            ko: 다음 항목 선택
+            es: Seleccionar siguiente coincidencia
+        - keys:
+            - Cmd
+            - K
+            - Cmd
+            - D
+          description:
+            en: Skip Selection to Next Occurrence
+            zh-CN: 跳过选择到下一个匹配项
+            zh-TW: 跳過選取至下一個相符項目
+            fr: Passer la sélection à l'occurrence suivante
+            de: Auswahl zum nächsten Vorkommen überspringen
+            ja: 選択をスキップして次の出現箇所へ
+            ko: 선택을 건너뛰고 다음 항목으로
+            es: Saltar a la siguiente coincidencia
+        - keys:
+            - Cmd
+            - Shift
+            - L
+          description:
+            en: Select All Occurrences
+            zh-CN: 选择所有匹配项
+            zh-TW: 選取所有相符項目
+            fr: Sélectionner toutes les occurrences
+            de: Alle Vorkommen auswählen
+            ja: すべての出現箇所を選択
+            ko: 모든 항목 선택
+            es: Seleccionar todas las coincidencias
+        - keys:
+            - Cmd
+            - L
+          description:
+            en: Select Current Line
+            zh-CN: 选择当前行
+            zh-TW: 選取目前行
+            fr: Sélectionner la ligne actuelle
+            de: Aktuelle Zeile auswählen
+            ja: 現在の行を選択
+            ko: 현재 줄 선택
+            es: Seleccionar línea actual
+        - keys:
+            - Ctrl
+            - Shift
+            - Cmd
+            - Left
+          description:
+            en: Shrink Selection
+            zh-CN: 缩小选择
+            zh-TW: 縮小選取
+            fr: Réduire la sélection
+            de: Auswahl verkleinern
+            ja: 選択範囲を縮小
+            ko: 선택 영역 축소
+            es: Reducir selección
+        - keys:
+            - Ctrl
+            - Shift
+            - Cmd
+            - Right
+          description:
+            en: Expand Selection
+            zh-CN: 扩大选择
+            zh-TW: 擴大選取
+            fr: Étendre la sélection
+            de: Auswahl erweitern
+            ja: 選択範囲を拡大
+            ko: 선택 영역 확장
+            es: Expandir selección
+        - keys:
+            - Cmd
+            - U
+          description:
+            en: Undo Last Cursor Operation
+            zh-CN: 撤销上一次光标操作
+            zh-TW: 復原上一次游標操作
+            fr: Annuler la dernière opération de curseur
+            de: Letzte Cursor-Operation rückgängig machen
+            ja: 最後のカーソル操作を元に戻す
+            ko: 마지막 커서 작업 실행 취소
+            es: Deshacer última operación de cursor
+        - keys:
+            - Shift
+            - Option
+            - Drag
+          description:
+            en: Column (Box) Selection
+            zh-CN: 列（框）选择
+            zh-TW: 欄（框）選取
+            fr: Sélection en colonne
+            de: Spaltenauswahl
+            ja: 列（ボックス）選択
+            ko: 열(박스) 선택
+            es: Selección de columna
+    - name:
+        en: Search & Replace
+        zh-CN: 搜索与替换
+        zh-TW: 搜尋與取代
+        fr: Rechercher et remplacer
+        de: Suchen und Ersetzen
+        ja: 検索と置換
+        ko: 검색 및 바꾸기
+        es: Buscar y reemplazar
+      shortcuts:
+        - keys:
+            - Cmd
+            - F
+          description:
+            en: Find
+            zh-CN: 查找
+            zh-TW: 尋找
+            fr: Rechercher
+            de: Suchen
+            ja: 検索
+            ko: 찾기
+            es: Buscar
+        - keys:
+            - Cmd
+            - Option
+            - F
+          description:
+            en: Replace
+            zh-CN: 替换
+            zh-TW: 取代
+            fr: Remplacer
+            de: Ersetzen
+            ja: 置換
+            ko: 바꾸기
+            es: Reemplazar
+        - keys:
+            - Cmd
+            - G
+          description:
+            en: Find Next
+            zh-CN: 查找下一个
+            zh-TW: 尋找下一個
+            fr: Rechercher le suivant
+            de: Nächstes suchen
+            ja: 次を検索
+            ko: 다음 찾기
+            es: Buscar siguiente
+        - keys:
+            - Shift
+            - Cmd
+            - G
+          description:
+            en: Find Previous
+            zh-CN: 查找上一个
+            zh-TW: 尋找上一個
+            fr: Rechercher le précédent
+            de: Vorheriges suchen
+            ja: 前を検索
+            ko: 이전 찾기
+            es: Buscar anterior
+        - keys:
+            - Option
+            - Enter
+          description:
+            en: Select All Matches
+            zh-CN: 选择所有匹配项
+            zh-TW: 選取所有相符項目
+            fr: Sélectionner toutes les correspondances
+            de: Alle Treffer auswählen
+            ja: すべての一致を選択
+            ko: 모든 일치 항목 선택
+            es: Seleccionar todas las coincidencias
+        - keys:
+            - Cmd
+            - Shift
+            - F
+          description:
+            en: Search Across Files
+            zh-CN: 在文件中搜索
+            zh-TW: 在檔案中搜尋
+            fr: Rechercher dans les fichiers
+            de: In Dateien suchen
+            ja: ファイル全体を検索
+            ko: 파일에서 검색
+            es: Buscar en archivos
+        - keys:
+            - Cmd
+            - Shift
+            - H
+          description:
+            en: Replace in Files
+            zh-CN: 在文件中替换
+            zh-TW: 在檔案中取代
+            fr: Remplacer dans les fichiers
+            de: In Dateien ersetzen
+            ja: ファイル内で置換
+            ko: 파일에서 바꾸기
+            es: Reemplazar en archivos
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Add Selection to Next Find Match
+            zh-CN: 将选择添加到下一个查找匹配项
+            zh-TW: 將選取新增至下一個尋找相符項目
+            fr: Ajouter la sélection à la correspondance suivante
+            de: Auswahl zur nächsten Übereinstimmung hinzufügen
+            ja: 次の検索一致に選択を追加
+            ko: 다음 찾기 일치에 선택 추가
+            es: Añadir selección a la siguiente coincidencia
+    - name:
+        en: File Management
+        zh-CN: 文件管理
+        zh-TW: 檔案管理
+        fr: Gestion des fichiers
+        de: Dateiverwaltung
+        ja: ファイル管理
+        ko: 파일 관리
+        es: Gestión de archivos
+      shortcuts:
+        - keys:
+            - Cmd
+            - 'N'
+          description:
+            en: New File
+            zh-CN: 新建文件
+            zh-TW: 新增檔案
+            fr: Nouveau fichier
+            de: Neue Datei
+            ja: 新しいファイル
+            ko: 새 파일
+            es: Nuevo archivo
+        - keys:
+            - Cmd
+            - O
+          description:
+            en: Open File
+            zh-CN: 打开文件
+            zh-TW: 開啟檔案
+            fr: Ouvrir un fichier
+            de: Datei öffnen
+            ja: ファイルを開く
+            ko: 파일 열기
+            es: Abrir archivo
+        - keys:
+            - Cmd
+            - S
+          description:
+            en: Save
+            zh-CN: 保存
+            zh-TW: 儲存
+            fr: Enregistrer
+            de: Speichern
+            ja: 保存
+            ko: 저장
+            es: Guardar
+        - keys:
+            - Cmd
+            - Shift
+            - S
+          description:
+            en: Save As
+            zh-CN: 另存为
+            zh-TW: 另存新檔
+            fr: Enregistrer sous
+            de: Speichern unter
+            ja: 名前を付けて保存
+            ko: 다른 이름으로 저장
+            es: Guardar como
+        - keys:
+            - Cmd
+            - K
+            - S
+          description:
+            en: Save All
+            zh-CN: 全部保存
+            zh-TW: 全部儲存
+            fr: Tout enregistrer
+            de: Alles speichern
+            ja: すべて保存
+            ko: 모두 저장
+            es: Guardar todo
+        - keys:
+            - Cmd
+            - K
+            - Cmd
+            - W
+          description:
+            en: Close All Editors
+            zh-CN: 关闭所有编辑器
+            zh-TW: 關閉所有編輯器
+            fr: Fermer tous les éditeurs
+            de: Alle Editoren schließen
+            ja: すべてのエディターを閉じる
+            ko: 모든 편집기 닫기
+            es: Cerrar todos los editores
+        - keys:
+            - Cmd
+            - K
+            - Enter
+          description:
+            en: Keep Open
+            zh-CN: 保持打开
+            zh-TW: 保持開啟
+            fr: Garder ouvert
+            de: Offen halten
+            ja: 開いたままにする
+            ko: 열어 두기
+            es: Mantener abierto
+        - keys:
+            - Ctrl
+            - Tab
+          description:
+            en: Open Next Editor
+            zh-CN: 打开下一个编辑器
+            zh-TW: 開啟下一個編輯器
+            fr: Ouvrir l'éditeur suivant
+            de: Nächsten Editor öffnen
+            ja: 次のエディターを開く
+            ko: 다음 편집기 열기
+            es: Abrir siguiente editor
+    - name:
+        en: Code Intelligence
+        zh-CN: 代码智能
+        zh-TW: 程式碼智慧
+        fr: Intelligence du code
+        de: Code-Intelligenz
+        ja: コードインテリジェンス
+        ko: 코드 인텔리전스
+        es: Inteligencia de código
+      shortcuts:
+        - keys:
+            - F12
+          description:
+            en: Go to Definition
+            zh-CN: 转到定义
+            zh-TW: 前往定義
+            fr: Aller à la définition
+            de: Gehe zur Definition
+            ja: 定義に移動
+            ko: 정의로 이동
+            es: Ir a la definición
+        - keys:
+            - Option
+            - F12
+          description:
+            en: Peek Definition
+            zh-CN: 速览定义
+            zh-TW: 預覽定義
+            fr: Aperçu de la définition
+            de: Definition einsehen
+            ja: 定義をピーク
+            ko: 정의 미리 보기
+            es: Vista previa de la definición
+        - keys:
+            - Cmd
+            - K
+            - F12
+          description:
+            en: Open Definition to the Side
+            zh-CN: 在侧边打开定义
+            zh-TW: 在側邊開啟定義
+            fr: Ouvrir la définition sur le côté
+            de: Definition seitlich öffnen
+            ja: 定義をサイドに開く
+            ko: 옆에 정의 열기
+            es: Abrir definición al lado
+        - keys:
+            - Cmd
+            - .
+          description:
+            en: Quick Fix
+            zh-CN: 快速修复
+            zh-TW: 快速修正
+            fr: Correction rapide
+            de: Schnellkorrektur
+            ja: クイックフィックス
+            ko: 빠른 수정
+            es: Corrección rápida
+        - keys:
+            - F2
+          description:
+            en: Rename Symbol
+            zh-CN: 重命名符号
+            zh-TW: 重新命名符號
+            fr: Renommer le symbole
+            de: Symbol umbenennen
+            ja: シンボルの名前を変更
+            ko: 기호 이름 바꾸기
+            es: Renombrar símbolo
+        - keys:
+            - Shift
+            - F12
+          description:
+            en: Show References
+            zh-CN: 显示引用
+            zh-TW: 顯示參考
+            fr: Afficher les références
+            de: Verweise anzeigen
+            ja: 参照を表示
+            ko: 참조 표시
+            es: Mostrar referencias
+        - keys:
+            - Cmd
+            - Shift
+            - Space
+          description:
+            en: Trigger Parameter Hints
+            zh-CN: 触发参数提示
+            zh-TW: 觸發參數提示
+            fr: Déclencher les indices de paramètres
+            de: Parameterhinweise auslösen
+            ja: パラメーターヒントのトリガー
+            ko: 매개변수 힌트 트리거
+            es: Activar sugerencias de parámetros
+        - keys:
+            - Ctrl
+            - Space
+          description:
+            en: Trigger Suggest
+            zh-CN: 触发建议
+            zh-TW: 觸發建議
+            fr: Déclencher la suggestion
+            de: Vorschläge auslösen
+            ja: サジェストのトリガー
+            ko: 제안 트리거
+            es: Activar sugerencias
+        - keys:
+            - Cmd
+            - K
+            - Cmd
+            - I
+          description:
+            en: Show Hover
+            zh-CN: 显示悬停信息
+            zh-TW: 顯示懸停資訊
+            fr: Afficher le survol
+            de: Hover anzeigen
+            ja: ホバーを表示
+            ko: 호버 표시
+            es: Mostrar informaci\xF3n emergente
+    - name:
+        en: Terminal
+        zh-CN: 终端
+        zh-TW: 終端機
+        fr: Terminal
+        de: Terminal
+        ja: ターミナル
+        ko: 터미널
+        es: Terminal
+      shortcuts:
+        - keys:
+            - Ctrl
+            - '`'
+          description:
+            en: Toggle Terminal
+            zh-CN: 切换终端
+            zh-TW: 切換終端機
+            fr: Basculer le terminal
+            de: Terminal umschalten
+            ja: ターミナルの切り替え
+            ko: 터미널 토글
+            es: Alternar terminal
+        - keys:
+            - Ctrl
+            - Shift
+            - '`'
+          description:
+            en: Create New Terminal
+            zh-CN: 创建新终端
+            zh-TW: 建立新終端機
+            fr: Créer un nouveau terminal
+            de: Neues Terminal erstellen
+            ja: 新しいターミナルを作成
+            ko: 새 터미널 만들기
+            es: Crear nuevo terminal
+        - keys:
+            - Cmd
+            - K
+          description:
+            en: Clear Terminal
+            zh-CN: 清除终端
+            zh-TW: 清除終端機
+            fr: Effacer le terminal
+            de: Terminal löschen
+            ja: ターミナルをクリア
+            ko: 터미널 지우기
+            es: Limpiar terminal
+        - keys:
+            - Cmd
+            - Up
+          description:
+            en: Scroll Up
+            zh-CN: 向上滚动
+            zh-TW: 向上捲動
+            fr: Défiler vers le haut
+            de: Nach oben scrollen
+            ja: 上にスクロール
+            ko: 위로 스크롤
+            es: Desplazar hacia arriba
+        - keys:
+            - Cmd
+            - Down
+          description:
+            en: Scroll Down
+            zh-CN: 向下滚动
+            zh-TW: 向下捲動
+            fr: Défiler vers le bas
+            de: Nach unten scrollen
+            ja: 下にスクロール
+            ko: 아래로 스크롤
+            es: Desplazar hacia abajo
+        - keys:
+            - Cmd
+            - C
+          description:
+            en: Copy Selection
+            zh-CN: 复制选中内容
+            zh-TW: 複製選取內容
+            fr: Copier la sélection
+            de: Auswahl kopieren
+            ja: 選択範囲をコピー
+            ko: 선택 항목 복사
+            es: Copiar selección
+        - keys:
+            - Cmd
+            - V
+          description:
+            en: Paste into Terminal
+            zh-CN: 粘贴到终端
+            zh-TW: 貼上至終端機
+            fr: Coller dans le terminal
+            de: In Terminal einf\xFCgen
+            ja: ターミナルに貼り付け
+            ko: 터미널에 붙여넣기
+            es: Pegar en terminal
+        - keys:
+            - Cmd
+            - \
+          description:
+            en: Split Terminal
+            zh-CN: 拆分终端
+            zh-TW: 分割終端機
+            fr: Diviser le terminal
+            de: Terminal teilen
+            ja: ターミナルを分割
+            ko: 터미널 분할
+            es: Dividir terminal
+    - name:
+        en: Debug
+        zh-CN: 调试
+        zh-TW: 偵錯
+        fr: Débogage
+        de: Debuggen
+        ja: デバッグ
+        ko: 디버그
+        es: Depuración
+      shortcuts:
+        - keys:
+            - F5
+          description:
+            en: Start / Continue
+            zh-CN: 启动/继续
+            zh-TW: 啟動/繼續
+            fr: Démarrer / Continuer
+            de: Starten / Fortfahren
+            ja: 開始/続行
+            ko: 시작/계속
+            es: Iniciar / Continuar
+        - keys:
+            - F9
+          description:
+            en: Toggle Breakpoint
+            zh-CN: 切换断点
+            zh-TW: 切換中斷點
+            fr: Basculer le point d'arrêt
+            de: Haltepunkt umschalten
+            ja: ブレークポイントの切り替え
+            ko: 중단점 토글
+            es: Alternar punto de interrupción
+        - keys:
+            - F10
+          description:
+            en: Step Over
+            zh-CN: 单步跳过
+            zh-TW: 不進入函式
+            fr: Pas à pas principal
+            de: Einzelüberspringen
+            ja: ステップオーバー
+            ko: 단위 실행
+            es: Paso a paso por procedimientos
+        - keys:
+            - F11
+          description:
+            en: Step Into
+            zh-CN: 单步进入
+            zh-TW: 進入函式
+            fr: Pas à pas détaillé
+            de: Einzelschritt
+            ja: ステップイン
+            ko: 한 단계씩 코드 실행
+            es: Paso a paso por instrucciones
+        - keys:
+            - Shift
+            - F11
+          description:
+            en: Step Out
+            zh-CN: 单步跳出
+            zh-TW: 跳出函式
+            fr: Pas à pas sortant
+            de: Ausf\xFChrungsschritt
+            ja: ステップアウト
+            ko: 프로시저 나가기
+            es: Paso a paso para salir
+        - keys:
+            - Shift
+            - F5
+          description:
+            en: Stop
+            zh-CN: 停止
+            zh-TW: 停止
+            fr: Arrêter
+            de: Stoppen
+            ja: 停止
+            ko: 중지
+            es: Detener
+        - keys:
+            - Cmd
+            - Shift
+            - F5
+          description:
+            en: Restart
+            zh-CN: 重新启动
+            zh-TW: 重新啟動
+            fr: Redémarrer
+            de: Neu starten
+            ja: 再起動
+            ko: 다시 시작
+            es: Reiniciar
+        - keys:
+            - Shift
+            - Cmd
+            - D
+          description:
+            en: Open Debug Console
+            zh-CN: 打开调试控制台
+            zh-TW: 開啟偵錯主控台
+            fr: Ouvrir la console de débogage
+            de: Debug-Konsole öffnen
+            ja: デバッグコンソールを開く
+            ko: 디버그 콘솔 열기
+            es: Abrir consola de depuración
+- app: VSCode (IntelliJ)
+  icon: vscode
+  groups:
+    - name:
+        en: General
+        zh-CN: 常规
+        zh-TW: 一般
+        fr: Général
+        de: Allgemein
+        ja: 一般
+        ko: 일반
+        es: General
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - A
+          description:
+            en: Find Action (Command Palette)
+            zh-CN: 查找操作（命令面板）
+            zh-TW: 尋找操作（命令面板）
+            fr: Trouver une action (palette de commandes)
+            de: Aktion finden (Befehlspalette)
+            ja: アクション検索（コマンドパレット）
+            ko: 액션 찾기 (명령 팔레트)
+            es: Buscar acción (paleta de comandos)
+        - keys:
+            - Shift
+            - Shift
+          description:
+            en: Search Everywhere
+            zh-CN: 全局搜索
+            zh-TW: 全域搜尋
+            fr: Rechercher partout
+            de: Überall suchen
+            ja: どこでも検索
+            ko: 전체 검색
+            es: Buscar en todas partes
+        - keys:
+            - Cmd
+            - ','
+          description:
+            en: Settings
+            zh-CN: 设置
+            zh-TW: 設定
+            fr: Paramètres
+            de: Einstellungen
+            ja: 設定
+            ko: 설정
+            es: Configuración
+        - keys:
+            - Cmd
+            - ;
+          description:
+            en: Project Structure
+            zh-CN: 项目结构
+            zh-TW: 專案結構
+            fr: Structure du projet
+            de: Projektstruktur
+            ja: プロジェクト構造
+            ko: 프로젝트 구조
+            es: Estructura del proyecto
+        - keys:
+            - Cmd
+            - Shift
+            - F12
+          description:
+            en: Hide All Tool Windows
+            zh-CN: 隐藏所有工具窗口
+            zh-TW: 隱藏所有工具視窗
+            fr: Masquer toutes les fenêtres d'outils
+            de: Alle Werkzeugfenster ausblenden
+            ja: すべてのツールウィンドウを非表示
+            ko: 모든 도구 창 숨기기
+            es: Ocultar todas las ventanas de herramientas
+        - keys:
+            - Cmd
+            - '`'
+          description:
+            en: Switch Project Window
+            zh-CN: 切换项目窗口
+            zh-TW: 切換專案視窗
+            fr: Changer de fenêtre de projet
+            de: Projektfenster wechseln
+            ja: プロジェクトウィンドウを切り替え
+            ko: 프로젝트 창 전환
+            es: Cambiar ventana de proyecto
+    - name:
+        en: Editing
+        zh-CN: 编辑
+        zh-TW: 編輯
+        fr: Édition
+        de: Bearbeitung
+        ja: 編集
+        ko: 편집
+        es: Edición
+      shortcuts:
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Duplicate Line
+            zh-CN: 复制行
+            zh-TW: 複製行
+            fr: Dupliquer la ligne
+            de: Zeile duplizieren
+            ja: 行を複製
+            ko: 줄 복제
+            es: Duplicar línea
+        - keys:
+            - Cmd
+            - Backspace
+          description:
+            en: Delete Line
+            zh-CN: 删除行
+            zh-TW: 刪除行
+            fr: Supprimer la ligne
+            de: Zeile löschen
+            ja: 行を削除
+            ko: 줄 삭제
+            es: Eliminar línea
+        - keys:
+            - Cmd
+            - Shift
+            - Up
+          description:
+            en: Move Statement Up
+            zh-CN: 向上移动语句
+            zh-TW: 向上移動語句
+            fr: Déplacer l'instruction vers le haut
+            de: Anweisung nach oben verschieben
+            ja: ステートメントを上に移動
+            ko: 구문 위로 이동
+            es: Mover instrucción arriba
+        - keys:
+            - Cmd
+            - Shift
+            - Down
+          description:
+            en: Move Statement Down
+            zh-CN: 向下移动语句
+            zh-TW: 向下移動語句
+            fr: Déplacer l'instruction vers le bas
+            de: Anweisung nach unten verschieben
+            ja: ステートメントを下に移動
+            ko: 구문 아래로 이동
+            es: Mover instrucción abajo
+        - keys:
+            - Option
+            - Shift
+            - Up
+          description:
+            en: Move Line Up
+            zh-CN: 向上移动行
+            zh-TW: 向上移動行
+            fr: Déplacer la ligne vers le haut
+            de: Zeile nach oben verschieben
+            ja: 行を上に移動
+            ko: 줄 위로 이동
+            es: Mover línea arriba
+        - keys:
+            - Option
+            - Shift
+            - Down
+          description:
+            en: Move Line Down
+            zh-CN: 向下移动行
+            zh-TW: 向下移動行
+            fr: Déplacer la ligne vers le bas
+            de: Zeile nach unten verschieben
+            ja: 行を下に移動
+            ko: 줄 아래로 이동
+            es: Mover línea abajo
+        - keys:
+            - Cmd
+            - /
+          description:
+            en: Line Comment
+            zh-CN: 行注释
+            zh-TW: 行註解
+            fr: Commenter la ligne
+            de: Zeilenkommentar
+            ja: 行コメント
+            ko: 줄 주석
+            es: Comentar línea
+        - keys:
+            - Cmd
+            - Shift
+            - /
+          description:
+            en: Block Comment
+            zh-CN: 块注释
+            zh-TW: 區塊註解
+            fr: Commenter le bloc
+            de: Blockkommentar
+            ja: ブロックコメント
+            ko: 블록 주석
+            es: Comentar bloque
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Extend Selection
+            zh-CN: 扩展选区
+            zh-TW: 擴展選取
+            fr: Étendre la sélection
+            de: Auswahl erweitern
+            ja: 選択範囲を拡張
+            ko: 선택 영역 확장
+            es: Ampliar selección
+        - keys:
+            - Cmd
+            - Shift
+            - W
+          description:
+            en: Shrink Selection
+            zh-CN: 收缩选区
+            zh-TW: 縮小選取
+            fr: Réduire la sélection
+            de: Auswahl verkleinern
+            ja: 選択範囲を縮小
+            ko: 선택 영역 축소
+            es: Reducir selección
+        - keys:
+            - Ctrl
+            - Shift
+            - J
+          description:
+            en: Join Lines
+            zh-CN: 合并行
+            zh-TW: 合併行
+            fr: Joindre les lignes
+            de: Zeilen verbinden
+            ja: 行を結合
+            ko: 줄 합치기
+            es: Unir líneas
+        - keys:
+            - Cmd
+            - Shift
+            - U
+          description:
+            en: Toggle Case
+            zh-CN: 切换大小写
+            zh-TW: 切換大小寫
+            fr: Changer la casse
+            de: Groß-/Kleinschreibung umschalten
+            ja: 大文字小文字を切り替え
+            ko: 대소문자 전환
+            es: Alternar mayúsculas/minúsculas
+        - keys:
+            - Option
+            - Enter
+          description:
+            en: Show Intention Actions
+            zh-CN: 显示意图操作
+            zh-TW: 顯示意圖操作
+            fr: Afficher les actions d'intention
+            de: Absichtsaktionen anzeigen
+            ja: インテンションアクションを表示
+            ko: 의도 작업 표시
+            es: Mostrar acciones de intención
+    - name:
+        en: Navigation
+        zh-CN: 导航
+        zh-TW: 導覽
+        fr: Navigation
+        de: Navigation
+        ja: ナビゲーション
+        ko: 탐색
+        es: Navegación
+      shortcuts:
+        - keys:
+            - Cmd
+            - O
+          description:
+            en: Go to Class
+            zh-CN: 跳转到类
+            zh-TW: 跳轉到類別
+            fr: Aller à la classe
+            de: Zur Klasse gehen
+            ja: クラスに移動
+            ko: 클래스로 이동
+            es: Ir a clase
+        - keys:
+            - Cmd
+            - Shift
+            - O
+          description:
+            en: Go to File
+            zh-CN: 跳转到文件
+            zh-TW: 跳轉到檔案
+            fr: Aller au fichier
+            de: Zur Datei gehen
+            ja: ファイルに移動
+            ko: 파일로 이동
+            es: Ir a archivo
+        - keys:
+            - Cmd
+            - Option
+            - O
+          description:
+            en: Go to Symbol
+            zh-CN: 跳转到符号
+            zh-TW: 跳轉到符號
+            fr: Aller au symbole
+            de: Zum Symbol gehen
+            ja: シンボルに移動
+            ko: 심볼로 이동
+            es: Ir a símbolo
+        - keys:
+            - Cmd
+            - E
+          description:
+            en: Recent Files
+            zh-CN: 最近的文件
+            zh-TW: 最近的檔案
+            fr: Fichiers récents
+            de: Zuletzt verwendete Dateien
+            ja: 最近のファイル
+            ko: 최근 파일
+            es: Archivos recientes
+        - keys:
+            - Cmd
+            - B
+          description:
+            en: Go to Declaration
+            zh-CN: 跳转到声明
+            zh-TW: 跳轉到宣告
+            fr: Aller à la déclaration
+            de: Zur Deklaration gehen
+            ja: 宣言に移動
+            ko: 선언으로 이동
+            es: Ir a declaración
+        - keys:
+            - Cmd
+            - Option
+            - B
+          description:
+            en: Go to Implementation
+            zh-CN: 跳转到实现
+            zh-TW: 跳轉到實作
+            fr: Aller à l'implémentation
+            de: Zur Implementierung gehen
+            ja: 実装に移動
+            ko: 구현으로 이동
+            es: Ir a implementación
+        - keys:
+            - Cmd
+            - U
+          description:
+            en: Go to Super Method
+            zh-CN: 跳转到父方法
+            zh-TW: 跳轉到父方法
+            fr: Aller à la super méthode
+            de: Zur Supermethode gehen
+            ja: スーパーメソッドに移動
+            ko: 상위 메서드로 이동
+            es: Ir a súper método
+        - keys:
+            - Cmd
+            - Shift
+            - Backspace
+          description:
+            en: Last Edit Location
+            zh-CN: 上次编辑位置
+            zh-TW: 上次編輯位置
+            fr: Dernier emplacement d'édition
+            de: Letzte Bearbeitungsstelle
+            ja: 最後の編集位置
+            ko: 마지막 편집 위치
+            es: Última ubicación de edición
+        - keys:
+            - Cmd
+            - G
+          description:
+            en: Go to Line
+            zh-CN: 跳转到行
+            zh-TW: 跳轉到行
+            fr: Aller à la ligne
+            de: Zur Zeile gehen
+            ja: 行に移動
+            ko: 줄로 이동
+            es: Ir a línea
+        - keys:
+            - F2
+          description:
+            en: Next Error
+            zh-CN: 下一个错误
+            zh-TW: 下一個錯誤
+            fr: Erreur suivante
+            de: Nächster Fehler
+            ja: 次のエラー
+            ko: 다음 오류
+            es: Siguiente error
+        - keys:
+            - Cmd
+            - '['
+          description:
+            en: Navigate Back
+            zh-CN: 后退导航
+            zh-TW: 向後導覽
+            fr: Naviguer en arrière
+            de: Zurück navigieren
+            ja: 戻る
+            ko: 뒤로 이동
+            es: Navegar atrás
+        - keys:
+            - Cmd
+            - ']'
+          description:
+            en: Navigate Forward
+            zh-CN: 前进导航
+            zh-TW: 向前導覽
+            fr: Naviguer en avant
+            de: Vorwärts navigieren
+            ja: 進む
+            ko: 앞으로 이동
+            es: Navegar adelante
+    - name:
+        en: Search & Replace
+        zh-CN: 搜索和替换
+        zh-TW: 搜尋與取代
+        fr: Rechercher et remplacer
+        de: Suchen und Ersetzen
+        ja: 検索と置換
+        ko: 검색 및 바꾸기
+        es: Buscar y reemplazar
+      shortcuts:
+        - keys:
+            - Cmd
+            - F
+          description:
+            en: Find
+            zh-CN: 查找
+            zh-TW: 尋找
+            fr: Rechercher
+            de: Suchen
+            ja: 検索
+            ko: 찾기
+            es: Buscar
+        - keys:
+            - Cmd
+            - R
+          description:
+            en: Replace
+            zh-CN: 替换
+            zh-TW: 取代
+            fr: Remplacer
+            de: Ersetzen
+            ja: 置換
+            ko: 바꾸기
+            es: Reemplazar
+        - keys:
+            - Cmd
+            - Shift
+            - F
+          description:
+            en: Find in Path
+            zh-CN: 在路径中查找
+            zh-TW: 在路徑中尋找
+            fr: Rechercher dans le chemin
+            de: Im Pfad suchen
+            ja: パス内検索
+            ko: 경로에서 찾기
+            es: Buscar en ruta
+        - keys:
+            - Cmd
+            - Shift
+            - R
+          description:
+            en: Replace in Path
+            zh-CN: 在路径中替换
+            zh-TW: 在路徑中取代
+            fr: Remplacer dans le chemin
+            de: Im Pfad ersetzen
+            ja: パス内置換
+            ko: 경로에서 바꾸기
+            es: Reemplazar en ruta
+        - keys:
+            - Cmd
+            - G
+          description:
+            en: Find Next
+            zh-CN: 查找下一个
+            zh-TW: 尋找下一個
+            fr: Rechercher le suivant
+            de: Nächstes suchen
+            ja: 次を検索
+            ko: 다음 찾기
+            es: Buscar siguiente
+        - keys:
+            - Cmd
+            - Shift
+            - G
+          description:
+            en: Find Previous
+            zh-CN: 查找上一个
+            zh-TW: 尋找上一個
+            fr: Rechercher le précédent
+            de: Vorheriges suchen
+            ja: 前を検索
+            ko: 이전 찾기
+            es: Buscar anterior
+    - name:
+        en: Refactoring
+        zh-CN: 重构
+        zh-TW: 重構
+        fr: Refactorisation
+        de: Refactoring
+        ja: リファクタリング
+        ko: 리팩토링
+        es: Refactorización
+      shortcuts:
+        - keys:
+            - Ctrl
+            - T
+          description:
+            en: Refactor This
+            zh-CN: 重构此项
+            zh-TW: 重構此項
+            fr: Refactoriser ceci
+            de: Dies refaktorisieren
+            ja: リファクタリング
+            ko: 이것을 리팩토링
+            es: Refactorizar esto
+        - keys:
+            - F6
+          description:
+            en: Move
+            zh-CN: 移动
+            zh-TW: 移動
+            fr: Déplacer
+            de: Verschieben
+            ja: 移動
+            ko: 이동
+            es: Mover
+        - keys:
+            - Shift
+            - F6
+          description:
+            en: Rename
+            zh-CN: 重命名
+            zh-TW: 重新命名
+            fr: Renommer
+            de: Umbenennen
+            ja: 名前変更
+            ko: 이름 변경
+            es: Renombrar
+        - keys:
+            - Cmd
+            - F6
+          description:
+            en: Change Signature
+            zh-CN: 更改签名
+            zh-TW: 更改簽名
+            fr: Modifier la signature
+            de: Signatur ändern
+            ja: シグネチャの変更
+            ko: 시그니처 변경
+            es: Cambiar firma
+        - keys:
+            - Cmd
+            - Option
+            - V
+          description:
+            en: Extract Variable
+            zh-CN: 提取变量
+            zh-TW: 提取變數
+            fr: Extraire la variable
+            de: Variable extrahieren
+            ja: 変数の抽出
+            ko: 변수 추출
+            es: Extraer variable
+        - keys:
+            - Cmd
+            - Option
+            - M
+          description:
+            en: Extract Method
+            zh-CN: 提取方法
+            zh-TW: 提取方法
+            fr: Extraire la méthode
+            de: Methode extrahieren
+            ja: メソッドの抽出
+            ko: 메서드 추출
+            es: Extraer método
+        - keys:
+            - Cmd
+            - Option
+            - C
+          description:
+            en: Extract Constant
+            zh-CN: 提取常量
+            zh-TW: 提取常數
+            fr: Extraire la constante
+            de: Konstante extrahieren
+            ja: 定数の抽出
+            ko: 상수 추출
+            es: Extraer constante
+    - name:
+        en: Run & Debug
+        zh-CN: 运行和调试
+        zh-TW: 執行與除錯
+        fr: Exécuter et déboguer
+        de: Ausführen und Debuggen
+        ja: 実行とデバッグ
+        ko: 실행 및 디버그
+        es: Ejecutar y depurar
+      shortcuts:
+        - keys:
+            - Ctrl
+            - R
+          description:
+            en: Run
+            zh-CN: 运行
+            zh-TW: 執行
+            fr: Exécuter
+            de: Ausführen
+            ja: 実行
+            ko: 실행
+            es: Ejecutar
+        - keys:
+            - Ctrl
+            - D
+          description:
+            en: Debug
+            zh-CN: 调试
+            zh-TW: 除錯
+            fr: Déboguer
+            de: Debuggen
+            ja: デバッグ
+            ko: 디버그
+            es: Depurar
+        - keys:
+            - Cmd
+            - F2
+          description:
+            en: Stop
+            zh-CN: 停止
+            zh-TW: 停止
+            fr: Arrêter
+            de: Stoppen
+            ja: 停止
+            ko: 중지
+            es: Detener
+        - keys:
+            - Cmd
+            - F8
+          description:
+            en: Toggle Breakpoint
+            zh-CN: 切换断点
+            zh-TW: 切換中斷點
+            fr: Basculer le point d'arrêt
+            de: Haltepunkt umschalten
+            ja: ブレークポイントの切り替え
+            ko: 중단점 전환
+            es: Alternar punto de interrupción
+        - keys:
+            - F8
+          description:
+            en: Step Over
+            zh-CN: 单步跳过
+            zh-TW: 跳過
+            fr: Passer au-dessus
+            de: Drüber springen
+            ja: ステップオーバー
+            ko: 스텝 오버
+            es: Saltar paso
+        - keys:
+            - F7
+          description:
+            en: Step Into
+            zh-CN: 单步进入
+            zh-TW: 跳入
+            fr: Entrer dans
+            de: Hinein springen
+            ja: ステップイン
+            ko: 스텝 인
+            es: Entrar en paso
+        - keys:
+            - Shift
+            - F8
+          description:
+            en: Step Out
+            zh-CN: 单步跳出
+            zh-TW: 跳出
+            fr: Sortir de
+            de: Heraus springen
+            ja: ステップアウト
+            ko: 스텝 아웃
+            es: Salir de paso
+        - keys:
+            - Option
+            - F9
+          description:
+            en: Run to Cursor
+            zh-CN: 运行到光标
+            zh-TW: 執行到游標
+            fr: Exécuter jusqu'au curseur
+            de: Bis zum Cursor ausführen
+            ja: カーソルまで実行
+            ko: 커서까지 실행
+            es: Ejecutar hasta el cursor
+- app: Cursor (Default)
+  icon: cursor
+  groups:
+    - name:
+        en: AI Features
+        zh-CN: AI 功能
+        zh-TW: AI 功能
+        fr: Fonctionnalités IA
+        de: KI-Funktionen
+        ja: AI機能
+        ko: AI 기능
+        es: Funciones de IA
+      shortcuts:
+        - keys:
+            - Cmd
+            - K
+          description:
+            en: Inline Edit (AI)
+            zh-CN: 内联编辑（AI）
+            zh-TW: 內聯編輯（AI）
+            fr: Édition en ligne (IA)
+            de: Inline-Bearbeitung (KI)
+            ja: インライン編集（AI）
+            ko: 인라인 편집 (AI)
+            es: Edición en línea (IA)
+        - keys:
+            - Cmd
+            - L
+          description:
+            en: Open AI Chat
+            zh-CN: 打开 AI 聊天
+            zh-TW: 開啟 AI 聊天
+            fr: Ouvrir le chat IA
+            de: KI-Chat öffnen
+            ja: AIチャットを開く
+            ko: AI 채팅 열기
+            es: Abrir chat de IA
+        - keys:
+            - Cmd
+            - Shift
+            - L
+          description:
+            en: Add Selection to Chat
+            zh-CN: 将选区添加到聊天
+            zh-TW: 將選取內容加入聊天
+            fr: Ajouter la sélection au chat
+            de: Auswahl zum Chat hinzufügen
+            ja: 選択範囲をチャットに追加
+            ko: 선택 영역을 채팅에 추가
+            es: Agregar selección al chat
+        - keys:
+            - Cmd
+            - I
+          description:
+            en: Open Composer
+            zh-CN: 打开 Composer
+            zh-TW: 開啟 Composer
+            fr: Ouvrir Composer
+            de: Composer öffnen
+            ja: Composerを開く
+            ko: Composer 열기
+            es: Abrir Composer
+        - keys:
+            - Cmd
+            - Shift
+            - I
+          description:
+            en: Toggle Composer
+            zh-CN: 切换 Composer
+            zh-TW: 切換 Composer
+            fr: Basculer Composer
+            de: Composer umschalten
+            ja: Composerを切り替え
+            ko: Composer 전환
+            es: Alternar Composer
+        - keys:
+            - Ctrl
+            - Shift
+            - L
+          description:
+            en: Add Terminal Output to Chat
+            zh-CN: 将终端输出添加到聊天
+            zh-TW: 將終端輸出加入聊天
+            fr: Ajouter la sortie du terminal au chat
+            de: Terminalausgabe zum Chat hinzufügen
+            ja: ターミナル出力をチャットに追加
+            ko: 터미널 출력을 채팅에 추가
+            es: Agregar salida de terminal al chat
+        - keys:
+            - Cmd
+            - .
+          description:
+            en: Accept AI Suggestion
+            zh-CN: 接受 AI 建议
+            zh-TW: 接受 AI 建議
+            fr: Accepter la suggestion IA
+            de: KI-Vorschlag annehmen
+            ja: AIの提案を受け入れる
+            ko: AI 제안 수락
+            es: Aceptar sugerencia de IA
+        - keys:
+            - Escape
+          description:
+            en: Reject AI Suggestion
+            zh-CN: 拒绝 AI 建议
+            zh-TW: 拒絕 AI 建議
+            fr: Rejeter la suggestion IA
+            de: KI-Vorschlag ablehnen
+            ja: AIの提案を拒否
+            ko: AI 제안 거부
+            es: Rechazar sugerencia de IA
+        - keys:
+            - Tab
+          description:
+            en: Accept Autocomplete
+            zh-CN: 接受自动补全
+            zh-TW: 接受自動補全
+            fr: Accepter l'autocomplétion
+            de: Autovervollständigung annehmen
+            ja: オートコンプリートを受け入れる
+            ko: 자동 완성 수락
+            es: Aceptar autocompletado
+        - keys:
+            - Cmd
+            - Shift
+            - K
+          description:
+            en: Generate in Terminal
+            zh-CN: 在终端中生成
+            zh-TW: 在終端中生成
+            fr: Générer dans le terminal
+            de: Im Terminal generieren
+            ja: ターミナルで生成
+            ko: 터미널에서 생성
+            es: Generar en terminal
+    - name:
+        en: Editor Basics
+        zh-CN: 编辑器基础
+        zh-TW: 編輯器基礎
+        fr: Bases de l'éditeur
+        de: Editor-Grundlagen
+        ja: エディタの基本
+        ko: 편집기 기본
+        es: Fundamentos del editor
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - P
+          description:
+            en: Command Palette
+            zh-CN: 命令面板
+            zh-TW: 命令面板
+            fr: Palette de commandes
+            de: Befehlspalette
+            ja: コマンドパレット
+            ko: 명령 팔레트
+            es: Paleta de comandos
+        - keys:
+            - Cmd
+            - P
+          description:
+            en: Quick Open File
+            zh-CN: 快速打开文件
+            zh-TW: 快速開啟檔案
+            fr: Ouverture rapide de fichier
+            de: Datei schnell öffnen
+            ja: クイックファイルオープン
+            ko: 빠른 파일 열기
+            es: Apertura rápida de archivo
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Add Selection to Next Find Match
+            zh-CN: 将选区添加到下一个匹配项
+            zh-TW: 將選取內容加入下一個匹配項
+            fr: Ajouter la sélection à la correspondance suivante
+            de: Auswahl zur nächsten Übereinstimmung hinzufügen
+            ja: 次の一致に選択範囲を追加
+            ko: 다음 일치 항목에 선택 추가
+            es: Agregar selección a la siguiente coincidencia
+        - keys:
+            - Cmd
+            - Shift
+            - K
+          description:
+            en: Delete Line
+            zh-CN: 删除行
+            zh-TW: 刪除行
+            fr: Supprimer la ligne
+            de: Zeile löschen
+            ja: 行を削除
+            ko: 줄 삭제
+            es: Eliminar línea
+        - keys:
+            - Option
+            - Up
+          description:
+            en: Move Line Up
+            zh-CN: 向上移动行
+            zh-TW: 向上移動行
+            fr: Déplacer la ligne vers le haut
+            de: Zeile nach oben verschieben
+            ja: 行を上に移動
+            ko: 줄 위로 이동
+            es: Mover línea hacia arriba
+        - keys:
+            - Option
+            - Down
+          description:
+            en: Move Line Down
+            zh-CN: 向下移动行
+            zh-TW: 向下移動行
+            fr: Déplacer la ligne vers le bas
+            de: Zeile nach unten verschieben
+            ja: 行を下に移動
+            ko: 줄 아래로 이동
+            es: Mover línea hacia abajo
+        - keys:
+            - Shift
+            - Option
+            - Up
+          description:
+            en: Copy Line Up
+            zh-CN: 向上复制行
+            zh-TW: 向上複製行
+            fr: Copier la ligne vers le haut
+            de: Zeile nach oben kopieren
+            ja: 行を上にコピー
+            ko: 줄 위로 복사
+            es: Copiar línea hacia arriba
+        - keys:
+            - Shift
+            - Option
+            - Down
+          description:
+            en: Copy Line Down
+            zh-CN: 向下复制行
+            zh-TW: 向下複製行
+            fr: Copier la ligne vers le bas
+            de: Zeile nach unten kopieren
+            ja: 行を下にコピー
+            ko: 줄 아래로 복사
+            es: Copiar línea hacia abajo
+        - keys:
+            - Cmd
+            - /
+          description:
+            en: Toggle Line Comment
+            zh-CN: 切换行注释
+            zh-TW: 切換行註解
+            fr: Basculer le commentaire de ligne
+            de: Zeilenkommentar umschalten
+            ja: 行コメントの切り替え
+            ko: 줄 주석 전환
+            es: Alternar comentario de línea
+        - keys:
+            - Cmd
+            - Enter
+          description:
+            en: Insert Line Below
+            zh-CN: 在下方插入行
+            zh-TW: 在下方插入行
+            fr: Insérer une ligne en dessous
+            de: Zeile darunter einfügen
+            ja: 下に行を挿入
+            ko: 아래에 줄 삽입
+            es: Insertar línea debajo
+        - keys:
+            - Cmd
+            - Shift
+            - Enter
+          description:
+            en: Insert Line Above
+            zh-CN: 在上方插入行
+            zh-TW: 在上方插入行
+            fr: Insérer une ligne au-dessus
+            de: Zeile darüber einfügen
+            ja: 上に行を挿入
+            ko: 위에 줄 삽입
+            es: Insertar línea arriba
+        - keys:
+            - Cmd
+            - B
+          description:
+            en: Toggle Sidebar
+            zh-CN: 切换侧边栏
+            zh-TW: 切換側邊欄
+            fr: Basculer la barre latérale
+            de: Seitenleiste umschalten
+            ja: サイドバーの切り替え
+            ko: 사이드바 전환
+            es: Alternar barra lateral
+        - keys:
+            - Ctrl
+            - '`'
+          description:
+            en: Toggle Terminal
+            zh-CN: 切换终端
+            zh-TW: 切換終端
+            fr: Basculer le terminal
+            de: Terminal umschalten
+            ja: ターミナルの切り替え
+            ko: 터미널 전환
+            es: Alternar terminal
+        - keys:
+            - Cmd
+            - \
+          description:
+            en: Split Editor
+            zh-CN: 拆分编辑器
+            zh-TW: 分割編輯器
+            fr: Diviser l'éditeur
+            de: Editor teilen
+            ja: エディタを分割
+            ko: 편집기 분할
+            es: Dividir editor
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Close Editor
+            zh-CN: 关闭编辑器
+            zh-TW: 關閉編輯器
+            fr: Fermer l'éditeur
+            de: Editor schließen
+            ja: エディタを閉じる
+            ko: 편집기 닫기
+            es: Cerrar editor
+    - name:
+        en: Navigation
+        zh-CN: 导航
+        zh-TW: 導航
+        fr: Navigation
+        de: Navigation
+        ja: ナビゲーション
+        ko: 탐색
+        es: Navegación
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - E
+          description:
+            en: Explorer
+            zh-CN: 资源管理器
+            zh-TW: 檔案總管
+            fr: Explorateur
+            de: Explorer
+            ja: エクスプローラー
+            ko: 탐색기
+            es: Explorador
+        - keys:
+            - Cmd
+            - Shift
+            - F
+          description:
+            en: Search
+            zh-CN: 搜索
+            zh-TW: 搜尋
+            fr: Rechercher
+            de: Suchen
+            ja: 検索
+            ko: 검색
+            es: Buscar
+        - keys:
+            - Cmd
+            - Shift
+            - G
+          description:
+            en: Source Control
+            zh-CN: 源代码管理
+            zh-TW: 原始碼控制
+            fr: Contrôle de code source
+            de: Quellcodeverwaltung
+            ja: ソース管理
+            ko: 소스 제어
+            es: Control de código fuente
+        - keys:
+            - F12
+          description:
+            en: Go to Definition
+            zh-CN: 转到定义
+            zh-TW: 前往定義
+            fr: Aller à la définition
+            de: Zur Definition gehen
+            ja: 定義に移動
+            ko: 정의로 이동
+            es: Ir a la definición
+        - keys:
+            - Cmd
+            - Shift
+            - O
+          description:
+            en: Go to Symbol
+            zh-CN: 转到符号
+            zh-TW: 前往符號
+            fr: Aller au symbole
+            de: Zum Symbol gehen
+            ja: シンボルに移動
+            ko: 심볼로 이동
+            es: Ir al símbolo
+        - keys:
+            - Ctrl
+            - G
+          description:
+            en: Go to Line
+            zh-CN: 转到行
+            zh-TW: 前往行
+            fr: Aller à la ligne
+            de: Zur Zeile gehen
+            ja: 行に移動
+            ko: 줄로 이동
+            es: Ir a la línea
+        - keys:
+            - Ctrl
+            - Tab
+          description:
+            en: Switch Editor
+            zh-CN: 切换编辑器
+            zh-TW: 切換編輯器
+            fr: Changer d'éditeur
+            de: Editor wechseln
+            ja: エディタを切り替え
+            ko: 편집기 전환
+            es: Cambiar editor
+        - keys:
+            - Cmd
+            - Shift
+            - M
+          description:
+            en: Problems Panel
+            zh-CN: 问题面板
+            zh-TW: 問題面板
+            fr: Panneau des problèmes
+            de: Probleme-Panel
+            ja: 問題パネル
+            ko: 문제 패널
+            es: Panel de problemas
+- app: Cursor (IntelliJ)
+  icon: cursor
+  groups:
+    - name:
+        en: AI Features
+        zh-CN: AI 功能
+        zh-TW: AI 功能
+        fr: Fonctionnalités IA
+        de: KI-Funktionen
+        ja: AI機能
+        ko: AI 기능
+        es: Funciones de IA
+      shortcuts:
+        - keys:
+            - Cmd
+            - K
+          description:
+            en: Inline Edit (AI)
+            zh-CN: 内联编辑（AI）
+            zh-TW: 內聯編輯（AI）
+            fr: Édition en ligne (IA)
+            de: Inline-Bearbeitung (KI)
+            ja: インライン編集（AI）
+            ko: 인라인 편집 (AI)
+            es: Edición en línea (IA)
+        - keys:
+            - Cmd
+            - L
+          description:
+            en: Open AI Chat
+            zh-CN: 打开 AI 聊天
+            zh-TW: 開啟 AI 聊天
+            fr: Ouvrir le chat IA
+            de: KI-Chat öffnen
+            ja: AIチャットを開く
+            ko: AI 채팅 열기
+            es: Abrir chat de IA
+        - keys:
+            - Cmd
+            - Shift
+            - L
+          description:
+            en: Add Selection to Chat
+            zh-CN: 将选区添加到聊天
+            zh-TW: 將選取內容加入聊天
+            fr: Ajouter la sélection au chat
+            de: Auswahl zum Chat hinzufügen
+            ja: 選択範囲をチャットに追加
+            ko: 선택 영역을 채팅에 추가
+            es: Agregar selección al chat
+        - keys:
+            - Cmd
+            - I
+          description:
+            en: Open Composer
+            zh-CN: 打开 Composer
+            zh-TW: 開啟 Composer
+            fr: Ouvrir Composer
+            de: Composer öffnen
+            ja: Composerを開く
+            ko: Composer 열기
+            es: Abrir Composer
+        - keys:
+            - Cmd
+            - Shift
+            - I
+          description:
+            en: Toggle Composer
+            zh-CN: 切换 Composer
+            zh-TW: 切換 Composer
+            fr: Basculer Composer
+            de: Composer umschalten
+            ja: Composerを切り替え
+            ko: Composer 전환
+            es: Alternar Composer
+        - keys:
+            - Ctrl
+            - Shift
+            - L
+          description:
+            en: Add Terminal Output to Chat
+            zh-CN: 将终端输出添加到聊天
+            zh-TW: 將終端輸出加入聊天
+            fr: Ajouter la sortie du terminal au chat
+            de: Terminalausgabe zum Chat hinzufügen
+            ja: ターミナル出力をチャットに追加
+            ko: 터미널 출력을 채팅에 추가
+            es: Agregar salida de terminal al chat
+        - keys:
+            - Cmd
+            - .
+          description:
+            en: Accept AI Suggestion
+            zh-CN: 接受 AI 建议
+            zh-TW: 接受 AI 建議
+            fr: Accepter la suggestion IA
+            de: KI-Vorschlag annehmen
+            ja: AIの提案を受け入れる
+            ko: AI 제안 수락
+            es: Aceptar sugerencia de IA
+        - keys:
+            - Escape
+          description:
+            en: Reject AI Suggestion
+            zh-CN: 拒绝 AI 建议
+            zh-TW: 拒絕 AI 建議
+            fr: Rejeter la suggestion IA
+            de: KI-Vorschlag ablehnen
+            ja: AIの提案を拒否
+            ko: AI 제안 거부
+            es: Rechazar sugerencia de IA
+        - keys:
+            - Tab
+          description:
+            en: Accept Autocomplete
+            zh-CN: 接受自动补全
+            zh-TW: 接受自動補全
+            fr: Accepter l'autocomplétion
+            de: Autovervollständigung annehmen
+            ja: オートコンプリートを受け入れる
+            ko: 자동 완성 수락
+            es: Aceptar autocompletado
+        - keys:
+            - Cmd
+            - Shift
+            - K
+          description:
+            en: Generate in Terminal
+            zh-CN: 在终端中生成
+            zh-TW: 在終端中生成
+            fr: Générer dans le terminal
+            de: Im Terminal generieren
+            ja: ターミナルで生成
+            ko: 터미널에서 생성
+            es: Generar en terminal
+    - name:
+        en: Editor (IntelliJ Style)
+        zh-CN: 编辑器（IntelliJ 风格）
+        zh-TW: 編輯器（IntelliJ 風格）
+        fr: Éditeur (style IntelliJ)
+        de: Editor (IntelliJ-Stil)
+        ja: エディタ（IntelliJスタイル）
+        ko: 편집기 (IntelliJ 스타일)
+        es: Editor (estilo IntelliJ)
+      shortcuts:
+        - keys:
+            - Cmd
+            - Shift
+            - A
+          description:
+            en: Find Action
+            zh-CN: 查找操作
+            zh-TW: 尋找動作
+            fr: Rechercher une action
+            de: Aktion suchen
+            ja: アクションを検索
+            ko: 액션 찾기
+            es: Buscar acción
+        - keys:
+            - Shift
+            - Shift
+          description:
+            en: Search Everywhere
+            zh-CN: 全局搜索
+            zh-TW: 全域搜尋
+            fr: Rechercher partout
+            de: Überall suchen
+            ja: すべてを検索
+            ko: 전체 검색
+            es: Buscar en todas partes
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Duplicate Line
+            zh-CN: 复制行
+            zh-TW: 複製行
+            fr: Dupliquer la ligne
+            de: Zeile duplizieren
+            ja: 行を複製
+            ko: 줄 복제
+            es: Duplicar línea
+        - keys:
+            - Cmd
+            - Backspace
+          description:
+            en: Delete Line
+            zh-CN: 删除行
+            zh-TW: 刪除行
+            fr: Supprimer la ligne
+            de: Zeile löschen
+            ja: 行を削除
+            ko: 줄 삭제
+            es: Eliminar línea
+        - keys:
+            - Cmd
+            - /
+          description:
+            en: Line Comment
+            zh-CN: 行注释
+            zh-TW: 行註解
+            fr: Commentaire de ligne
+            de: Zeilenkommentar
+            ja: 行コメント
+            ko: 줄 주석
+            es: Comentario de línea
+        - keys:
+            - Cmd
+            - Shift
+            - /
+          description:
+            en: Block Comment
+            zh-CN: 块注释
+            zh-TW: 區塊註解
+            fr: Commentaire de bloc
+            de: Blockkommentar
+            ja: ブロックコメント
+            ko: 블록 주석
+            es: Comentario de bloque
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Extend Selection
+            zh-CN: 扩展选区
+            zh-TW: 擴展選取
+            fr: Étendre la sélection
+            de: Auswahl erweitern
+            ja: 選択範囲を拡張
+            ko: 선택 영역 확장
+            es: Extender selección
+        - keys:
+            - Cmd
+            - E
+          description:
+            en: Recent Files
+            zh-CN: 最近的文件
+            zh-TW: 最近的檔案
+            fr: Fichiers récents
+            de: Letzte Dateien
+            ja: 最近のファイル
+            ko: 최근 파일
+            es: Archivos recientes
+    - name:
+        en: Navigation (IntelliJ Style)
+        zh-CN: 导航（IntelliJ 风格）
+        zh-TW: 導航（IntelliJ 風格）
+        fr: Navigation (style IntelliJ)
+        de: Navigation (IntelliJ-Stil)
+        ja: ナビゲーション（IntelliJスタイル）
+        ko: 탐색 (IntelliJ 스타일)
+        es: Navegación (estilo IntelliJ)
+      shortcuts:
+        - keys:
+            - Cmd
+            - O
+          description:
+            en: Go to Class
+            zh-CN: 转到类
+            zh-TW: 前往類別
+            fr: Aller à la classe
+            de: Zur Klasse gehen
+            ja: クラスに移動
+            ko: 클래스로 이동
+            es: Ir a la clase
+        - keys:
+            - Cmd
+            - Shift
+            - O
+          description:
+            en: Go to File
+            zh-CN: 转到文件
+            zh-TW: 前往檔案
+            fr: Aller au fichier
+            de: Zur Datei gehen
+            ja: ファイルに移動
+            ko: 파일로 이동
+            es: Ir al archivo
+        - keys:
+            - Cmd
+            - B
+          description:
+            en: Go to Declaration
+            zh-CN: 转到声明
+            zh-TW: 前往宣告
+            fr: Aller à la déclaration
+            de: Zur Deklaration gehen
+            ja: 宣言に移動
+            ko: 선언으로 이동
+            es: Ir a la declaración
+        - keys:
+            - Cmd
+            - Option
+            - B
+          description:
+            en: Go to Implementation
+            zh-CN: 转到实现
+            zh-TW: 前往實作
+            fr: Aller à l'implémentation
+            de: Zur Implementierung gehen
+            ja: 実装に移動
+            ko: 구현으로 이동
+            es: Ir a la implementación
+        - keys:
+            - Cmd
+            - G
+          description:
+            en: Go to Line
+            zh-CN: 转到行
+            zh-TW: 前往行
+            fr: Aller à la ligne
+            de: Zur Zeile gehen
+            ja: 行に移動
+            ko: 줄로 이동
+            es: Ir a la línea
+        - keys:
+            - Cmd
+            - '['
+          description:
+            en: Navigate Back
+            zh-CN: 向后导航
+            zh-TW: 向後導航
+            fr: Naviguer en arrière
+            de: Zurück navigieren
+            ja: 前に戻る
+            ko: 뒤로 탐색
+            es: Navegar hacia atrás
+        - keys:
+            - Cmd
+            - ']'
+          description:
+            en: Navigate Forward
+            zh-CN: 向前导航
+            zh-TW: 向前導航
+            fr: Naviguer en avant
+            de: Vorwärts navigieren
+            ja: 前に進む
+            ko: 앞으로 탐색
+            es: Navegar hacia adelante
+        - keys:
+            - F2
+          description:
+            en: Next Error
+            zh-CN: 下一个错误
+            zh-TW: 下一個錯誤
+            fr: Erreur suivante
+            de: Nächster Fehler
+            ja: 次のエラー
+            ko: 다음 오류
+            es: Siguiente error
+- app: Terminal (macOS)
+  icon: terminal
+  groups:
+    - name:
+        en: Tabs & Windows
+        zh-CN: 标签页与窗口
+        zh-TW: 分頁與視窗
+        fr: Onglets et fenêtres
+        de: Tabs und Fenster
+        ja: タブとウィンドウ
+        ko: 탭과 창
+        es: Pestañas y ventanas
+      shortcuts:
+        - keys:
+            - Cmd
+            - T
+          description:
+            en: New tab
+            zh-CN: 新建标签页
+            zh-TW: 新增分頁
+            fr: Nouvel onglet
+            de: Neuer Tab
+            ja: 新しいタブ
+            ko: 새 탭
+            es: Nueva pestaña
+        - keys:
+            - Cmd
+            - 'N'
+          description:
+            en: New window
+            zh-CN: 新建窗口
+            zh-TW: 新增視窗
+            fr: Nouvelle fenêtre
+            de: Neues Fenster
+            ja: 新しいウィンドウ
+            ko: 새 창
+            es: Nueva ventana
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Close tab
+            zh-CN: 关闭标签页
+            zh-TW: 關閉分頁
+            fr: Fermer l'onglet
+            de: Tab schließen
+            ja: タブを閉じる
+            ko: 탭 닫기
+            es: Cerrar pestaña
+        - keys:
+            - Cmd
+            - Shift
+            - '{'
+          description:
+            en: Previous tab
+            zh-CN: 上一个标签页
+            zh-TW: 上一個分頁
+            fr: Onglet précédent
+            de: Vorheriger Tab
+            ja: 前のタブ
+            ko: 이전 탭
+            es: Pestaña anterior
+        - keys:
+            - Cmd
+            - Shift
+            - '}'
+          description:
+            en: Next tab
+            zh-CN: 下一个标签页
+            zh-TW: 下一個分頁
+            fr: Onglet suivant
+            de: Nächster Tab
+            ja: 次のタブ
+            ko: 다음 탭
+            es: Pestaña siguiente
+        - keys:
+            - Cmd
+            - 1-9
+          description:
+            en: Switch to tab 1–9
+            zh-CN: 切换到第1–9个标签页
+            zh-TW: 切換到第1–9個分頁
+            fr: Basculer vers l'onglet 1–9
+            de: Zu Tab 1–9 wechseln
+            ja: タブ1〜9に切り替え
+            ko: 탭 1–9로 전환
+            es: Cambiar a pestaña 1–9
+    - name:
+        en: Cursor Movement
+        zh-CN: 光标移动
+        zh-TW: 游標移動
+        fr: Déplacement du curseur
+        de: Cursorbewegung
+        ja: カーソル移動
+        ko: 커서 이동
+        es: Movimiento del cursor
+      shortcuts:
+        - keys:
+            - Ctrl
+            - A
+          description:
+            en: Move to beginning of line
+            zh-CN: 移动到行首
+            zh-TW: 移動到行首
+            fr: Aller au début de la ligne
+            de: Zum Zeilenanfang
+            ja: 行頭に移動
+            ko: 줄 시작으로 이동
+            es: Ir al inicio de la línea
+        - keys:
+            - Ctrl
+            - E
+          description:
+            en: Move to end of line
+            zh-CN: 移动到行尾
+            zh-TW: 移動到行尾
+            fr: Aller à la fin de la ligne
+            de: Zum Zeilenende
+            ja: 行末に移動
+            ko: 줄 끝으로 이동
+            es: Ir al final de la línea
+        - keys:
+            - Ctrl
+            - F
+          description:
+            en: Move forward one character
+            zh-CN: 向前移动一个字符
+            zh-TW: 向前移動一個字元
+            fr: Avancer d'un caractère
+            de: Ein Zeichen vorwärts
+            ja: 1文字進む
+            ko: 한 글자 앞으로 이동
+            es: Avanzar un carácter
+        - keys:
+            - Ctrl
+            - B
+          description:
+            en: Move backward one character
+            zh-CN: 向后移动一个字符
+            zh-TW: 向後移動一個字元
+            fr: Reculer d'un caractère
+            de: Ein Zeichen rückwärts
+            ja: 1文字戻る
+            ko: 한 글자 뒤로 이동
+            es: Retroceder un carácter
+        - keys:
+            - Option
+            - F
+          description:
+            en: Move forward one word
+            zh-CN: 向前移动一个单词
+            zh-TW: 向前移動一個單字
+            fr: Avancer d'un mot
+            de: Ein Wort vorwärts
+            ja: 1単語進む
+            ko: 한 단어 앞으로 이동
+            es: Avanzar una palabra
+        - keys:
+            - Option
+            - B
+          description:
+            en: Move backward one word
+            zh-CN: 向后移动一个单词
+            zh-TW: 向後移動一個單字
+            fr: Reculer d'un mot
+            de: Ein Wort rückwärts
+            ja: 1単語戻る
+            ko: 한 단어 뒤로 이동
+            es: Retroceder una palabra
+        - keys:
+            - Ctrl
+            - P
+          description:
+            en: Previous command in history
+            zh-CN: 上一条历史命令
+            zh-TW: 上一條歷史指令
+            fr: Commande précédente dans l'historique
+            de: Vorheriger Befehl im Verlauf
+            ja: 前の履歴コマンド
+            ko: 이전 명령어
+            es: Comando anterior en el historial
+        - keys:
+            - Ctrl
+            - 'N'
+          description:
+            en: Next command in history
+            zh-CN: 下一条历史命令
+            zh-TW: 下一條歷史指令
+            fr: Commande suivante dans l'historique
+            de: Nächster Befehl im Verlauf
+            ja: 次の履歴コマンド
+            ko: 다음 명령어
+            es: Comando siguiente en el historial
+    - name:
+        en: Text Manipulation
+        zh-CN: 文本操作
+        zh-TW: 文字操作
+        fr: Manipulation de texte
+        de: Textbearbeitung
+        ja: テキスト操作
+        ko: 텍스트 조작
+        es: Manipulación de texto
+      shortcuts:
+        - keys:
+            - Ctrl
+            - U
+          description:
+            en: Delete from cursor to start of line
+            zh-CN: 删除从光标到行首的内容
+            zh-TW: 刪除從游標到行首的內容
+            fr: Supprimer du curseur au début de la ligne
+            de: Vom Cursor bis Zeilenanfang löschen
+            ja: カーソルから行頭まで削除
+            ko: 커서에서 줄 시작까지 삭제
+            es: Eliminar desde el cursor hasta el inicio de la línea
+        - keys:
+            - Ctrl
+            - K
+          description:
+            en: Delete from cursor to end of line
+            zh-CN: 删除从光标到行尾的内容
+            zh-TW: 刪除從游標到行尾的內容
+            fr: Supprimer du curseur à la fin de la ligne
+            de: Vom Cursor bis Zeilenende löschen
+            ja: カーソルから行末まで削除
+            ko: 커서에서 줄 끝까지 삭제
+            es: Eliminar desde el cursor hasta el final de la línea
+        - keys:
+            - Ctrl
+            - W
+          description:
+            en: Delete word backward
+            zh-CN: 向后删除一个单词
+            zh-TW: 向後刪除一個單字
+            fr: Supprimer le mot précédent
+            de: Wort rückwärts löschen
+            ja: 前の単語を削除
+            ko: 이전 단어 삭제
+            es: Eliminar palabra hacia atrás
+        - keys:
+            - Option
+            - D
+          description:
+            en: Delete word forward
+            zh-CN: 向前删除一个单词
+            zh-TW: 向前刪除一個單字
+            fr: Supprimer le mot suivant
+            de: Wort vorwärts löschen
+            ja: 次の単語を削除
+            ko: 다음 단어 삭제
+            es: Eliminar palabra hacia adelante
+        - keys:
+            - Ctrl
+            - D
+          description:
+            en: Delete character forward
+            zh-CN: 向前删除一个字符
+            zh-TW: 向前刪除一個字元
+            fr: Supprimer le caractère suivant
+            de: Zeichen vorwärts löschen
+            ja: 次の文字を削除
+            ko: 다음 문자 삭제
+            es: Eliminar carácter hacia adelante
+        - keys:
+            - Ctrl
+            - H
+          description:
+            en: Delete character backward
+            zh-CN: 向后删除一个字符
+            zh-TW: 向後刪除一個字元
+            fr: Supprimer le caractère précédent
+            de: Zeichen rückwärts löschen
+            ja: 前の文字を削除
+            ko: 이전 문자 삭제
+            es: Eliminar carácter hacia atrás
+        - keys:
+            - Ctrl
+            - 'Y'
+          description:
+            en: Yank (paste) killed text
+            zh-CN: 粘贴已删除的文本
+            zh-TW: 貼上已刪除的文字
+            fr: Coller le texte supprimé
+            de: Gelöschten Text einfügen
+            ja: 削除したテキストを貼り付け
+            ko: 삭제한 텍스트 붙여넣기
+            es: Pegar texto eliminado
+        - keys:
+            - Ctrl
+            - T
+          description:
+            en: Transpose characters
+            zh-CN: 交换字符
+            zh-TW: 交換字元
+            fr: Transposer les caractères
+            de: Zeichen vertauschen
+            ja: 文字を入れ替え
+            ko: 문자 바꾸기
+            es: Transponer caracteres
+        - keys:
+            - Ctrl
+            - L
+          description:
+            en: Clear screen
+            zh-CN: 清屏
+            zh-TW: 清除畫面
+            fr: Effacer l'écran
+            de: Bildschirm löschen
+            ja: 画面をクリア
+            ko: 화면 지우기
+            es: Limpiar pantalla
+    - name:
+        en: Job Control
+        zh-CN: 作业控制
+        zh-TW: 作業控制
+        fr: Contrôle des tâches
+        de: Jobsteuerung
+        ja: ジョブ制御
+        ko: 작업 제어
+        es: Control de procesos
+      shortcuts:
+        - keys:
+            - Ctrl
+            - C
+          description:
+            en: Interrupt current process
+            zh-CN: 中断当前进程
+            zh-TW: 中斷目前程序
+            fr: Interrompre le processus en cours
+            de: Aktuellen Prozess abbrechen
+            ja: 現在のプロセスを中断
+            ko: 현재 프로세스 중단
+            es: Interrumpir proceso actual
+        - keys:
+            - Ctrl
+            - Z
+          description:
+            en: Suspend current process
+            zh-CN: 挂起当前进程
+            zh-TW: 暫停目前程序
+            fr: Suspendre le processus en cours
+            de: Aktuellen Prozess anhalten
+            ja: 現在のプロセスを一時停止
+            ko: 현재 프로세스 일시 중지
+            es: Suspender proceso actual
+        - keys:
+            - Ctrl
+            - D
+          description:
+            en: EOF / Logout
+            zh-CN: 文件结束/注销
+            zh-TW: 檔案結束/登出
+            fr: Fin de fichier / Déconnexion
+            de: Dateiende / Abmelden
+            ja: EOF / ログアウト
+            ko: EOF / 로그아웃
+            es: Fin de archivo / Cerrar sesión
+        - keys:
+            - Ctrl
+            - S
+          description:
+            en: Pause output
+            zh-CN: 暂停输出
+            zh-TW: 暫停輸出
+            fr: Mettre en pause la sortie
+            de: Ausgabe anhalten
+            ja: 出力を一時停止
+            ko: 출력 일시 중지
+            es: Pausar salida
+        - keys:
+            - Ctrl
+            - Q
+          description:
+            en: Resume output
+            zh-CN: 恢复输出
+            zh-TW: 恢復輸出
+            fr: Reprendre la sortie
+            de: Ausgabe fortsetzen
+            ja: 出力を再開
+            ko: 출력 재개
+            es: Reanudar salida
+        - keys:
+            - Ctrl
+            - R
+          description:
+            en: Reverse search history
+            zh-CN: 反向搜索历史
+            zh-TW: 反向搜尋歷史
+            fr: Recherche inversée dans l'historique
+            de: Rückwärtssuche im Verlauf
+            ja: 履歴を逆方向検索
+            ko: 역방향 기록 검색
+            es: Búsqueda inversa en el historial
+- app: Chrome
+  icon: chrome
+  groups:
+    - name:
+        en: Tabs
+        zh-CN: 标签页
+        zh-TW: 分頁
+        fr: Onglets
+        de: Tabs
+        ja: タブ
+        ko: 탭
+        es: Pestañas
+      shortcuts:
+        - keys:
+            - Cmd
+            - T
+          description:
+            en: New tab
+            zh-CN: 新建标签页
+            zh-TW: 新增分頁
+            fr: Nouvel onglet
+            de: Neuer Tab
+            ja: 新しいタブ
+            ko: 새 탭
+            es: Nueva pestaña
+        - keys:
+            - Cmd
+            - W
+          description:
+            en: Close tab
+            zh-CN: 关闭标签页
+            zh-TW: 關閉分頁
+            fr: Fermer l'onglet
+            de: Tab schließen
+            ja: タブを閉じる
+            ko: 탭 닫기
+            es: Cerrar pestaña
+        - keys:
+            - Cmd
+            - Shift
+            - T
+          description:
+            en: Reopen last closed tab
+            zh-CN: 重新打开最近关闭的标签页
+            zh-TW: 重新開啟最近關閉的分頁
+            fr: Rouvrir le dernier onglet fermé
+            de: Zuletzt geschlossenen Tab wieder öffnen
+            ja: 最後に閉じたタブを再度開く
+            ko: 마지막으로 닫은 탭 다시 열기
+            es: Reabrir última pestaña cerrada
+        - keys:
+            - Cmd
+            - Option
+            - Left
+          description:
+            en: Previous tab
+            zh-CN: 上一个标签页
+            zh-TW: 上一個分頁
+            fr: Onglet précédent
+            de: Vorheriger Tab
+            ja: 前のタブ
+            ko: 이전 탭
+            es: Pestaña anterior
+        - keys:
+            - Cmd
+            - Option
+            - Right
+          description:
+            en: Next tab
+            zh-CN: 下一个标签页
+            zh-TW: 下一個分頁
+            fr: Onglet suivant
+            de: Nächster Tab
+            ja: 次のタブ
+            ko: 다음 탭
+            es: Pestaña siguiente
+        - keys:
+            - Cmd
+            - 1-9
+          description:
+            en: Switch to tab 1–9
+            zh-CN: 切换到第1–9个标签页
+            zh-TW: 切換到第1–9個分頁
+            fr: Basculer vers l'onglet 1–9
+            de: Zu Tab 1–9 wechseln
+            ja: タブ1〜9に切り替え
+            ko: 탭 1–9로 전환
+            es: Cambiar a pestaña 1–9
+        - keys:
+            - Cmd
+            - Shift
+            - W
+          description:
+            en: Close window
+            zh-CN: 关闭窗口
+            zh-TW: 關閉視窗
+            fr: Fermer la fenêtre
+            de: Fenster schließen
+            ja: ウィンドウを閉じる
+            ko: 창 닫기
+            es: Cerrar ventana
+        - keys:
+            - Cmd
+            - 'N'
+          description:
+            en: New window
+            zh-CN: 新建窗口
+            zh-TW: 新增視窗
+            fr: Nouvelle fenêtre
+            de: Neues Fenster
+            ja: 新しいウィンドウ
+            ko: 새 창
+            es: Nueva ventana
+        - keys:
+            - Cmd
+            - Shift
+            - 'N'
+          description:
+            en: New incognito window
+            zh-CN: 新建隐身窗口
+            zh-TW: 新增無痕視窗
+            fr: Nouvelle fenêtre de navigation privée
+            de: Neues Inkognito-Fenster
+            ja: 新しいシークレットウィンドウ
+            ko: 새 시크릿 창
+            es: Nueva ventana de incógnito
+    - name:
+        en: Navigation
+        zh-CN: 导航
+        zh-TW: 導覽
+        fr: Navigation
+        de: Navigation
+        ja: ナビゲーション
+        ko: 탐색
+        es: Navegación
+      shortcuts:
+        - keys:
+            - Cmd
+            - L
+          description:
+            en: Focus address bar
+            zh-CN: 聚焦地址栏
+            zh-TW: 聚焦網址列
+            fr: Sélectionner la barre d'adresse
+            de: Adressleiste fokussieren
+            ja: アドレスバーにフォーカス
+            ko: 주소 표시줄 포커스
+            es: Enfocar barra de direcciones
+        - keys:
+            - Cmd
+            - R
+          description:
+            en: Reload page
+            zh-CN: 重新加载页面
+            zh-TW: 重新載入頁面
+            fr: Recharger la page
+            de: Seite neu laden
+            ja: ページを再読み込み
+            ko: 페이지 새로고침
+            es: Recargar página
+        - keys:
+            - Cmd
+            - Shift
+            - R
+          description:
+            en: Hard reload (ignore cache)
+            zh-CN: 强制重新加载（忽略缓存）
+            zh-TW: 強制重新載入（忽略快取）
+            fr: Rechargement forcé (ignorer le cache)
+            de: Harten Neuladen (Cache ignorieren)
+            ja: 強制再読み込み（キャッシュ無視）
+            ko: 강제 새로고침 (캐시 무시)
+            es: Recarga forzada (ignorar caché)
+        - keys:
+            - Cmd
+            - '['
+          description:
+            en: Go back
+            zh-CN: 后退
+            zh-TW: 上一頁
+            fr: Page précédente
+            de: Zurück
+            ja: 戻る
+            ko: 뒤로 가기
+            es: Ir atrás
+        - keys:
+            - Cmd
+            - ']'
+          description:
+            en: Go forward
+            zh-CN: 前进
+            zh-TW: 下一頁
+            fr: Page suivante
+            de: Vorwärts
+            ja: 進む
+            ko: 앞으로 가기
+            es: Ir adelante
+        - keys:
+            - Cmd
+            - Up
+          description:
+            en: Scroll to top of page
+            zh-CN: 滚动到页面顶部
+            zh-TW: 捲動到頁面頂部
+            fr: Aller en haut de la page
+            de: Zum Seitenanfang scrollen
+            ja: ページの先頭へスクロール
+            ko: 페이지 맨 위로 스크롤
+            es: Ir al inicio de la página
+        - keys:
+            - Cmd
+            - Down
+          description:
+            en: Scroll to bottom of page
+            zh-CN: 滚动到页面底部
+            zh-TW: 捲動到頁面底部
+            fr: Aller en bas de la page
+            de: Zum Seitenende scrollen
+            ja: ページの末尾へスクロール
+            ko: 페이지 맨 아래로 스크롤
+            es: Ir al final de la página
+        - keys:
+            - Space
+          description:
+            en: Scroll down one page
+            zh-CN: 向下滚动一页
+            zh-TW: 向下捲動一頁
+            fr: Défiler d'une page vers le bas
+            de: Eine Seite nach unten scrollen
+            ja: 1ページ下にスクロール
+            ko: 한 페이지 아래로 스크롤
+            es: Desplazar una página hacia abajo
+        - keys:
+            - Shift
+            - Space
+          description:
+            en: Scroll up one page
+            zh-CN: 向上滚动一页
+            zh-TW: 向上捲動一頁
+            fr: Défiler d'une page vers le haut
+            de: Eine Seite nach oben scrollen
+            ja: 1ページ上にスクロール
+            ko: 한 페이지 위로 스크롤
+            es: Desplazar una página hacia arriba
+        - keys:
+            - Cmd
+            - F
+          description:
+            en: Find on page
+            zh-CN: 在页面中查找
+            zh-TW: 在頁面中尋找
+            fr: Rechercher dans la page
+            de: Auf der Seite suchen
+            ja: ページ内検索
+            ko: 페이지에서 찾기
+            es: Buscar en la página
+        - keys:
+            - Cmd
+            - G
+          description:
+            en: Find next match
+            zh-CN: 查找下一个匹配项
+            zh-TW: 尋找下一個相符項目
+            fr: Résultat suivant
+            de: Nächste Übereinstimmung
+            ja: 次の一致を検索
+            ko: 다음 일치 항목 찾기
+            es: Buscar siguiente coincidencia
+    - name:
+        en: Developer Tools
+        zh-CN: 开发者工具
+        zh-TW: 開發者工具
+        fr: Outils de développement
+        de: Entwicklertools
+        ja: 開発者ツール
+        ko: 개발자 도구
+        es: Herramientas de desarrollo
+      shortcuts:
+        - keys:
+            - Cmd
+            - Option
+            - I
+          description:
+            en: Open DevTools
+            zh-CN: 打开开发者工具
+            zh-TW: 開啟開發者工具
+            fr: Ouvrir les outils de développement
+            de: Entwicklertools öffnen
+            ja: 開発者ツールを開く
+            ko: 개발자 도구 열기
+            es: Abrir herramientas de desarrollo
+        - keys:
+            - Cmd
+            - Option
+            - J
+          description:
+            en: Open JavaScript console
+            zh-CN: 打开JavaScript控制台
+            zh-TW: 開啟JavaScript主控台
+            fr: Ouvrir la console JavaScript
+            de: JavaScript-Konsole öffnen
+            ja: JavaScriptコンソールを開く
+            ko: JavaScript 콘솔 열기
+            es: Abrir consola JavaScript
+        - keys:
+            - Cmd
+            - Option
+            - U
+          description:
+            en: View page source
+            zh-CN: 查看页面源代码
+            zh-TW: 檢視頁面原始碼
+            fr: Afficher le code source de la page
+            de: Seitenquelltext anzeigen
+            ja: ページのソースを表示
+            ko: 페이지 소스 보기
+            es: Ver código fuente de la página
+        - keys:
+            - Cmd
+            - Option
+            - C
+          description:
+            en: Inspect element
+            zh-CN: 检查元素
+            zh-TW: 檢查元素
+            fr: Inspecter l'élément
+            de: Element untersuchen
+            ja: 要素を検証
+            ko: 요소 검사
+            es: Inspeccionar elemento
+        - keys:
+            - Cmd
+            - Shift
+            - C
+          description:
+            en: Toggle inspect mode
+            zh-CN: 切换检查模式
+            zh-TW: 切換檢查模式
+            fr: Activer/désactiver le mode inspection
+            de: Inspektionsmodus umschalten
+            ja: 検証モードの切り替え
+            ko: 검사 모드 전환
+            es: Alternar modo de inspección
+        - keys:
+            - F12
+          description:
+            en: Toggle DevTools
+            zh-CN: 切换开发者工具
+            zh-TW: 切換開發者工具
+            fr: Afficher/masquer les outils de développement
+            de: Entwicklertools umschalten
+            ja: 開発者ツールの表示切り替え
+            ko: 개발자 도구 전환
+            es: Alternar herramientas de desarrollo
+    - name:
+        en: Bookmarks & History
+        zh-CN: 书签与历史
+        zh-TW: 書籤與歷史
+        fr: Favoris et historique
+        de: Lesezeichen und Verlauf
+        ja: ブックマークと履歴
+        ko: 북마크와 기록
+        es: Marcadores e historial
+      shortcuts:
+        - keys:
+            - Cmd
+            - D
+          description:
+            en: Bookmark current page
+            zh-CN: 将当前页面加入书签
+            zh-TW: 將目前頁面加入書籤
+            fr: Ajouter la page aux favoris
+            de: Aktuelle Seite als Lesezeichen speichern
+            ja: 現在のページをブックマーク
+            ko: 현재 페이지 북마크
+            es: Agregar página a marcadores
+        - keys:
+            - Cmd
+            - Shift
+            - D
+          description:
+            en: Bookmark all open tabs
+            zh-CN: 将所有打开的标签页加入书签
+            zh-TW: 將所有開啟的分頁加入書籤
+            fr: Ajouter tous les onglets aux favoris
+            de: Alle offenen Tabs als Lesezeichen speichern
+            ja: 開いている全タブをブックマーク
+            ko: 열린 모든 탭 북마크
+            es: Agregar todas las pestañas a marcadores
+        - keys:
+            - Cmd
+            - Option
+            - B
+          description:
+            en: Open bookmark manager
+            zh-CN: 打开书签管理器
+            zh-TW: 開啟書籤管理員
+            fr: Ouvrir le gestionnaire de favoris
+            de: Lesezeichen-Manager öffnen
+            ja: ブックマークマネージャを開く
+            ko: 북마크 관리자 열기
+            es: Abrir administrador de marcadores
+        - keys:
+            - Cmd
+            - 'Y'
+          description:
+            en: Open history
+            zh-CN: 打开历史记录
+            zh-TW: 開啟歷史紀錄
+            fr: Ouvrir l'historique
+            de: Verlauf öffnen
+            ja: 履歴を開く
+            ko: 기록 열기
+            es: Abrir historial
+        - keys:
+            - Cmd
+            - Shift
+            - Delete
+          description:
+            en: Clear browsing data
+            zh-CN: 清除浏览数据
+            zh-TW: 清除瀏覽資料
+            fr: Effacer les données de navigation
+            de: Browserdaten löschen
+            ja: 閲覧データを削除
+            ko: 인터넷 사용 기록 삭제
+            es: Borrar datos de navegación
+        - keys:
+            - Cmd
+            - Shift
+            - B
+          description:
+            en: Toggle bookmarks bar
+            zh-CN: 切换书签栏
+            zh-TW: 切換書籤列
+            fr: Afficher/masquer la barre de favoris
+            de: Lesezeichenleiste umschalten
+            ja: ブックマークバーの表示切り替え
+            ko: 북마크 바 전환
+            es: Alternar barra de marcadores
+    - name:
+        en: Page Actions
+        zh-CN: 页面操作
+        zh-TW: 頁面動作
+        fr: Actions de page
+        de: Seitenaktionen
+        ja: ページ操作
+        ko: 페이지 동작
+        es: Acciones de página
+      shortcuts:
+        - keys:
+            - Cmd
+            - P
+          description:
+            en: Print page
+            zh-CN: 打印页面
+            zh-TW: 列印頁面
+            fr: Imprimer la page
+            de: Seite drucken
+            ja: ページを印刷
+            ko: 페이지 인쇄
+            es: Imprimir página
+        - keys:
+            - Cmd
+            - S
+          description:
+            en: Save page
+            zh-CN: 保存页面
+            zh-TW: 儲存頁面
+            fr: Enregistrer la page
+            de: Seite speichern
+            ja: ページを保存
+            ko: 페이지 저장
+            es: Guardar página
+        - keys:
+            - Cmd
+            - +
+          description:
+            en: Zoom in
+            zh-CN: 放大
+            zh-TW: 放大
+            fr: Zoom avant
+            de: Vergrößern
+            ja: 拡大
+            ko: 확대
+            es: Acercar
+        - keys:
+            - Cmd
+            - '-'
+          description:
+            en: Zoom out
+            zh-CN: 缩小
+            zh-TW: 縮小
+            fr: Zoom arrière
+            de: Verkleinern
+            ja: 縮小
+            ko: 축소
+            es: Alejar
+        - keys:
+            - Cmd
+            - '0'
+          description:
+            en: Reset zoom
+            zh-CN: 重置缩放
+            zh-TW: 重設縮放
+            fr: Réinitialiser le zoom
+            de: Zoom zurücksetzen
+            ja: ズームをリセット
+            ko: 확대/축소 초기화
+            es: Restablecer zoom
+        - keys:
+            - Cmd
+            - Shift
+            - F
+          description:
+            en: Toggle fullscreen
+            zh-CN: 切换全屏
+            zh-TW: 切換全螢幕
+            fr: Basculer en plein écran
+            de: Vollbild umschalten
+            ja: 全画面表示の切り替え
+            ko: 전체 화면 전환
+            es: Alternar pantalla completa
+- app: Vim
+  icon: vim
+  groups:
+    - name:
+        en: Modes
+        zh-CN: 模式
+        zh-TW: 模式
+        fr: Modes
+        de: Modi
+        ja: モード
+        ko: 모드
+        es: Modos
+      shortcuts:
+        - keys:
+            - i
+          description:
+            en: Insert before cursor
+            zh-CN: 在光标前插入
+            zh-TW: 在游標前插入
+            fr: Insérer avant le curseur
+            de: Vor dem Cursor einfügen
+            ja: カーソルの前に挿入
+            ko: 커서 앞에 삽입
+            es: Insertar antes del cursor
+        - keys:
+            - I
+          description:
+            en: Insert at beginning of line
+            zh-CN: 在行首插入
+            zh-TW: 在行首插入
+            fr: Insérer au début de la ligne
+            de: Am Zeilenanfang einfügen
+            ja: 行頭に挿入
+            ko: 줄 시작에 삽입
+            es: Insertar al inicio de la línea
+        - keys:
+            - a
+          description:
+            en: Insert after cursor
+            zh-CN: 在光标后插入
+            zh-TW: 在游標後插入
+            fr: Insérer après le curseur
+            de: Nach dem Cursor einfügen
+            ja: カーソルの後に挿入
+            ko: 커서 뒤에 삽입
+            es: Insertar después del cursor
+        - keys:
+            - A
+          description:
+            en: Insert at end of line
+            zh-CN: 在行尾插入
+            zh-TW: 在行尾插入
+            fr: Insérer à la fin de la ligne
+            de: Am Zeilenende einfügen
+            ja: 行末に挿入
+            ko: 줄 끝에 삽입
+            es: Insertar al final de la línea
+        - keys:
+            - o
+          description:
+            en: Open new line below
+            zh-CN: 在下方新建一行
+            zh-TW: 在下方新增一行
+            fr: Ouvrir une nouvelle ligne en dessous
+            de: Neue Zeile darunter öffnen
+            ja: 下に新しい行を開く
+            ko: 아래에 새 줄 열기
+            es: Abrir nueva línea debajo
+        - keys:
+            - O
+          description:
+            en: Open new line above
+            zh-CN: 在上方新建一行
+            zh-TW: 在上方新增一行
+            fr: Ouvrir une nouvelle ligne au-dessus
+            de: Neue Zeile darüber öffnen
+            ja: 上に新しい行を開く
+            ko: 위에 새 줄 열기
+            es: Abrir nueva línea arriba
+        - keys:
+            - Esc
+          description:
+            en: Return to normal mode
+            zh-CN: 返回普通模式
+            zh-TW: 返回一般模式
+            fr: Revenir au mode normal
+            de: Zum Normalmodus zurückkehren
+            ja: ノーマルモードに戻る
+            ko: 일반 모드로 돌아가기
+            es: Volver al modo normal
+        - keys:
+            - v
+          description:
+            en: Visual mode (character)
+            zh-CN: 可视模式（字符）
+            zh-TW: 可視模式（字元）
+            fr: Mode visuel (caractère)
+            de: Visueller Modus (Zeichen)
+            ja: ビジュアルモード（文字）
+            ko: 비주얼 모드 (문자)
+            es: Modo visual (carácter)
+        - keys:
+            - V
+          description:
+            en: Visual mode (line)
+            zh-CN: 可视模式（行）
+            zh-TW: 可視模式（行）
+            fr: Mode visuel (ligne)
+            de: Visueller Modus (Zeile)
+            ja: ビジュアルモード（行）
+            ko: 비주얼 모드 (줄)
+            es: Modo visual (línea)
+        - keys:
+            - Ctrl
+            - V
+          description:
+            en: Visual block mode
+            zh-CN: 可视块模式
+            zh-TW: 可視區塊模式
+            fr: Mode visuel par bloc
+            de: Visueller Blockmodus
+            ja: ビジュアルブロックモード
+            ko: 비주얼 블록 모드
+            es: Modo visual de bloque
+        - keys:
+            - ':'
+          description:
+            en: Command mode
+            zh-CN: 命令模式
+            zh-TW: 命令模式
+            fr: Mode commande
+            de: Befehlsmodus
+            ja: コマンドモード
+            ko: 명령 모드
+            es: Modo comando
+        - keys:
+            - R
+          description:
+            en: Replace mode
+            zh-CN: 替换模式
+            zh-TW: 取代模式
+            fr: Mode remplacement
+            de: Ersetzungsmodus
+            ja: 置換モード
+            ko: 바꾸기 모드
+            es: Modo reemplazo
+    - name:
+        en: Movement
+        zh-CN: 移动
+        zh-TW: 移動
+        fr: Déplacement
+        de: Bewegung
+        ja: 移動
+        ko: 이동
+        es: Movimiento
+      shortcuts:
+        - keys:
+            - h
+          description:
+            en: Move left
+            zh-CN: 向左移动
+            zh-TW: 向左移動
+            fr: Déplacer à gauche
+            de: Nach links bewegen
+            ja: 左に移動
+            ko: 왼쪽으로 이동
+            es: Mover a la izquierda
+        - keys:
+            - j
+          description:
+            en: Move down
+            zh-CN: 向下移动
+            zh-TW: 向下移動
+            fr: Déplacer vers le bas
+            de: Nach unten bewegen
+            ja: 下に移動
+            ko: 아래로 이동
+            es: Mover hacia abajo
+        - keys:
+            - k
+          description:
+            en: Move up
+            zh-CN: 向上移动
+            zh-TW: 向上移動
+            fr: Déplacer vers le haut
+            de: Nach oben bewegen
+            ja: 上に移動
+            ko: 위로 이동
+            es: Mover hacia arriba
+        - keys:
+            - l
+          description:
+            en: Move right
+            zh-CN: 向右移动
+            zh-TW: 向右移動
+            fr: Déplacer à droite
+            de: Nach rechts bewegen
+            ja: 右に移動
+            ko: 오른쪽으로 이동
+            es: Mover a la derecha
+        - keys:
+            - w
+          description:
+            en: Move to next word
+            zh-CN: 移动到下一个单词
+            zh-TW: 移動到下一個單字
+            fr: Aller au mot suivant
+            de: Zum nächsten Wort
+            ja: 次の単語に移動
+            ko: 다음 단어로 이동
+            es: Ir a la siguiente palabra
+        - keys:
+            - b
+          description:
+            en: Move to previous word
+            zh-CN: 移动到上一个单词
+            zh-TW: 移動到上一個單字
+            fr: Aller au mot précédent
+            de: Zum vorherigen Wort
+            ja: 前の単語に移動
+            ko: 이전 단어로 이동
+            es: Ir a la palabra anterior
+        - keys:
+            - e
+          description:
+            en: Move to end of word
+            zh-CN: 移动到单词末尾
+            zh-TW: 移動到單字末尾
+            fr: Aller à la fin du mot
+            de: Zum Wortende
+            ja: 単語の末尾に移動
+            ko: 단어 끝으로 이동
+            es: Ir al final de la palabra
+        - keys:
+            - '0'
+          description:
+            en: Move to beginning of line
+            zh-CN: 移动到行首
+            zh-TW: 移動到行首
+            fr: Aller au début de la ligne
+            de: Zum Zeilenanfang
+            ja: 行頭に移動
+            ko: 줄 시작으로 이동
+            es: Ir al inicio de la línea
+        - keys:
+            - ^
+          description:
+            en: Move to first non-blank character
+            zh-CN: 移动到第一个非空白字符
+            zh-TW: 移動到第一個非空白字元
+            fr: Aller au premier caractère non vide
+            de: Zum ersten Nicht-Leerzeichen
+            ja: 最初の非空白文字に移動
+            ko: 첫 번째 비공백 문자로 이동
+            es: Ir al primer carácter no vacío
+        - keys:
+            - $
+          description:
+            en: Move to end of line
+            zh-CN: 移动到行尾
+            zh-TW: 移動到行尾
+            fr: Aller à la fin de la ligne
+            de: Zum Zeilenende
+            ja: 行末に移動
+            ko: 줄 끝으로 이동
+            es: Ir al final de la línea
+        - keys:
+            - g
+            - g
+          description:
+            en: Go to first line of file
+            zh-CN: 跳转到文件第一行
+            zh-TW: 跳到檔案第一行
+            fr: Aller à la première ligne du fichier
+            de: Zur ersten Zeile der Datei
+            ja: ファイルの先頭行に移動
+            ko: 파일 첫 줄로 이동
+            es: Ir a la primera línea del archivo
+        - keys:
+            - G
+          description:
+            en: Go to last line of file
+            zh-CN: 跳转到文件最后一行
+            zh-TW: 跳到檔案最後一行
+            fr: Aller à la dernière ligne du fichier
+            de: Zur letzten Zeile der Datei
+            ja: ファイルの最終行に移動
+            ko: 파일 마지막 줄로 이동
+            es: Ir a la última línea del archivo
+        - keys:
+            - Ctrl
+            - D
+          description:
+            en: Scroll down half page
+            zh-CN: 向下滚动半页
+            zh-TW: 向下捲動半頁
+            fr: Défiler d'une demi-page vers le bas
+            de: Halbe Seite nach unten scrollen
+            ja: 半ページ下にスクロール
+            ko: 반 페이지 아래로 스크롤
+            es: Desplazar media página hacia abajo
+        - keys:
+            - Ctrl
+            - U
+          description:
+            en: Scroll up half page
+            zh-CN: 向上滚动半页
+            zh-TW: 向上捲動半頁
+            fr: Défiler d'une demi-page vers le haut
+            de: Halbe Seite nach oben scrollen
+            ja: 半ページ上にスクロール
+            ko: 반 페이지 위로 스크롤
+            es: Desplazar media página hacia arriba
+        - keys:
+            - Ctrl
+            - F
+          description:
+            en: Scroll down full page
+            zh-CN: 向下滚动一整页
+            zh-TW: 向下捲動一整頁
+            fr: Défiler d'une page vers le bas
+            de: Ganze Seite nach unten scrollen
+            ja: 1ページ下にスクロール
+            ko: 한 페이지 아래로 스크롤
+            es: Desplazar una página hacia abajo
+        - keys:
+            - Ctrl
+            - B
+          description:
+            en: Scroll up full page
+            zh-CN: 向上滚动一整页
+            zh-TW: 向上捲動一整頁
+            fr: Défiler d'une page vers le haut
+            de: Ganze Seite nach oben scrollen
+            ja: 1ページ上にスクロール
+            ko: 한 페이지 위로 스크롤
+            es: Desplazar una página hacia arriba
+        - keys:
+            - H
+          description:
+            en: Move to top of screen
+            zh-CN: 移动到屏幕顶部
+            zh-TW: 移動到螢幕頂部
+            fr: Aller en haut de l'écran
+            de: Zum oberen Bildschirmrand
+            ja: 画面上部に移動
+            ko: 화면 맨 위로 이동
+            es: Ir a la parte superior de la pantalla
+        - keys:
+            - M
+          description:
+            en: Move to middle of screen
+            zh-CN: 移动到屏幕中间
+            zh-TW: 移動到螢幕中間
+            fr: Aller au milieu de l'écran
+            de: Zur Bildschirmmitte
+            ja: 画面中央に移動
+            ko: 화면 중간으로 이동
+            es: Ir al centro de la pantalla
+        - keys:
+            - L
+          description:
+            en: Move to bottom of screen
+            zh-CN: 移动到屏幕底部
+            zh-TW: 移動到螢幕底部
+            fr: Aller en bas de l'écran
+            de: Zum unteren Bildschirmrand
+            ja: 画面下部に移動
+            ko: 화면 맨 아래로 이동
+            es: Ir a la parte inferior de la pantalla
+        - keys:
+            - f
+            - '{char}'
+          description:
+            en: Jump to next occurrence of character
+            zh-CN: 跳转到下一个指定字符
+            zh-TW: 跳到下一個指定字元
+            fr: Aller à la prochaine occurrence du caractère
+            de: Zum nächsten Vorkommen des Zeichens springen
+            ja: 次の指定文字にジャンプ
+            ko: 다음 해당 문자로 이동
+            es: Saltar a la siguiente aparición del carácter
+        - keys:
+            - F
+            - '{char}'
+          description:
+            en: Jump to previous occurrence of character
+            zh-CN: 跳转到上一个指定字符
+            zh-TW: 跳到上一個指定字元
+            fr: Aller à l'occurrence précédente du caractère
+            de: Zum vorherigen Vorkommen des Zeichens springen
+            ja: 前の指定文字にジャンプ
+            ko: 이전 해당 문자로 이동
+            es: Saltar a la aparición anterior del carácter
+        - keys:
+            - '%'
+          description:
+            en: Jump to matching bracket
+            zh-CN: 跳转到匹配的括号
+            zh-TW: 跳到對應的括號
+            fr: Aller à la parenthèse correspondante
+            de: Zur passenden Klammer springen
+            ja: 対応する括弧にジャンプ
+            ko: 일치하는 괄호로 이동
+            es: Saltar al paréntesis correspondiente
+    - name:
+        en: Editing
+        zh-CN: 编辑
+        zh-TW: 編輯
+        fr: Édition
+        de: Bearbeiten
+        ja: 編集
+        ko: 편집
+        es: Edición
+      shortcuts:
+        - keys:
+            - d
+            - d
+          description:
+            en: Delete entire line
+            zh-CN: 删除整行
+            zh-TW: 刪除整行
+            fr: Supprimer la ligne entière
+            de: Ganze Zeile löschen
+            ja: 行全体を削除
+            ko: 전체 줄 삭제
+            es: Eliminar línea completa
+        - keys:
+            - D
+          description:
+            en: Delete to end of line
+            zh-CN: 删除到行尾
+            zh-TW: 刪除到行尾
+            fr: Supprimer jusqu'à la fin de la ligne
+            de: Bis zum Zeilenende löschen
+            ja: 行末まで削除
+            ko: 줄 끝까지 삭제
+            es: Eliminar hasta el final de la línea
+        - keys:
+            - 'y'
+            - 'y'
+          description:
+            en: Yank (copy) entire line
+            zh-CN: 复制整行
+            zh-TW: 複製整行
+            fr: Copier la ligne entière
+            de: Ganze Zeile kopieren
+            ja: 行全体をヤンク（コピー）
+            ko: 전체 줄 복사
+            es: Copiar línea completa
+        - keys:
+            - p
+          description:
+            en: Paste after cursor
+            zh-CN: 在光标后粘贴
+            zh-TW: 在游標後貼上
+            fr: Coller après le curseur
+            de: Nach dem Cursor einfügen
+            ja: カーソルの後に貼り付け
+            ko: 커서 뒤에 붙여넣기
+            es: Pegar después del cursor
+        - keys:
+            - P
+          description:
+            en: Paste before cursor
+            zh-CN: 在光标前粘贴
+            zh-TW: 在游標前貼上
+            fr: Coller avant le curseur
+            de: Vor dem Cursor einfügen
+            ja: カーソルの前に貼り付け
+            ko: 커서 앞에 붙여넣기
+            es: Pegar antes del cursor
+        - keys:
+            - x
+          description:
+            en: Delete character under cursor
+            zh-CN: 删除光标下的字符
+            zh-TW: 刪除游標下的字元
+            fr: Supprimer le caractère sous le curseur
+            de: Zeichen unter dem Cursor löschen
+            ja: カーソル下の文字を削除
+            ko: 커서 아래 문자 삭제
+            es: Eliminar carácter bajo el cursor
+        - keys:
+            - r
+          description:
+            en: Replace character under cursor
+            zh-CN: 替换光标下的字符
+            zh-TW: 取代游標下的字元
+            fr: Remplacer le caractère sous le curseur
+            de: Zeichen unter dem Cursor ersetzen
+            ja: カーソル下の文字を置換
+            ko: 커서 아래 문자 바꾸기
+            es: Reemplazar carácter bajo el cursor
+        - keys:
+            - J
+          description:
+            en: Join current line with next
+            zh-CN: 将当前行与下一行合并
+            zh-TW: 將目前行與下一行合併
+            fr: Joindre la ligne courante avec la suivante
+            de: Aktuelle Zeile mit nächster verbinden
+            ja: 現在の行と次の行を結合
+            ko: 현재 줄과 다음 줄 합치기
+            es: Unir línea actual con la siguiente
+        - keys:
+            - '~'
+          description:
+            en: Toggle case of character
+            zh-CN: 切换字符大小写
+            zh-TW: 切換字元大小寫
+            fr: Inverser la casse du caractère
+            de: Groß-/Kleinschreibung umschalten
+            ja: 文字の大文字小文字を切り替え
+            ko: 문자 대소문자 전환
+            es: Cambiar mayúscula/minúscula del carácter
+        - keys:
+            - .
+          description:
+            en: Repeat last command
+            zh-CN: 重复上一个命令
+            zh-TW: 重複上一個指令
+            fr: Répéter la dernière commande
+            de: Letzten Befehl wiederholen
+            ja: 最後のコマンドを繰り返す
+            ko: 마지막 명령 반복
+            es: Repetir último comando
+        - keys:
+            - u
+          description:
+            en: Undo
+            zh-CN: 撤销
+            zh-TW: 復原
+            fr: Annuler
+            de: Rückgängig
+            ja: 元に戻す
+            ko: 실행 취소
+            es: Deshacer
+        - keys:
+            - Ctrl
+            - R
+          description:
+            en: Redo
+            zh-CN: 重做
+            zh-TW: 重做
+            fr: Rétablir
+            de: Wiederherstellen
+            ja: やり直す
+            ko: 다시 실행
+            es: Rehacer
+        - keys:
+            - '>'
+            - '>'
+          description:
+            en: Indent line
+            zh-CN: 缩进行
+            zh-TW: 縮排行
+            fr: Indenter la ligne
+            de: Zeile einrücken
+            ja: 行をインデント
+            ko: 줄 들여쓰기
+            es: Indentar línea
+        - keys:
+            - <
+            - <
+          description:
+            en: Unindent line
+            zh-CN: 取消缩进行
+            zh-TW: 取消縮排行
+            fr: Désindenter la ligne
+            de: Zeileneinrückung entfernen
+            ja: 行のインデントを解除
+            ko: 줄 내어쓰기
+            es: Desindentar línea
+        - keys:
+            - c
+            - i
+            - w
+          description:
+            en: Change inner word
+            zh-CN: 修改单词内部
+            zh-TW: 修改單字內部
+            fr: Changer le mot intérieur
+            de: Inneres Wort ändern
+            ja: 内側の単語を変更
+            ko: 안쪽 단어 변경
+            es: Cambiar palabra interior
+        - keys:
+            - c
+            - a
+            - w
+          description:
+            en: Change around word
+            zh-CN: 修改单词及周围
+            zh-TW: 修改單字及周圍
+            fr: Changer autour du mot
+            de: Wort mit Umgebung ändern
+            ja: 単語とその周辺を変更
+            ko: 단어와 주변 변경
+            es: Cambiar alrededor de la palabra
+        - keys:
+            - c
+            - i
+            - '"'
+          description:
+            en: Change inside double quotes
+            zh-CN: 修改双引号内的内容
+            zh-TW: 修改雙引號內的內容
+            fr: Changer à l'intérieur des guillemets doubles
+            de: Inhalt innerhalb doppelter Anführungszeichen ändern
+            ja: ダブルクォート内を変更
+            ko: 큰따옴표 안의 내용 변경
+            es: Cambiar dentro de comillas dobles
+        - keys:
+            - c
+            - i
+            - (
+          description:
+            en: Change inside parentheses
+            zh-CN: 修改括号内的内容
+            zh-TW: 修改括號內的內容
+            fr: Changer à l'intérieur des parenthèses
+            de: Inhalt innerhalb der Klammern ändern
+            ja: 括弧内を変更
+            ko: 괄호 안의 내용 변경
+            es: Cambiar dentro de paréntesis
+    - name:
+        en: Search & Replace
+        zh-CN: 搜索与替换
+        zh-TW: 搜尋與取代
+        fr: Recherche et remplacement
+        de: Suchen und Ersetzen
+        ja: 検索と置換
+        ko: 검색 및 바꾸기
+        es: Buscar y reemplazar
+      shortcuts:
+        - keys:
+            - /
+          description:
+            en: Search forward
+            zh-CN: 向前搜索
+            zh-TW: 向前搜尋
+            fr: Rechercher vers l'avant
+            de: Vorwärts suchen
+            ja: 前方検索
+            ko: 앞으로 검색
+            es: Buscar hacia adelante
+        - keys:
+            - '?'
+          description:
+            en: Search backward
+            zh-CN: 向后搜索
+            zh-TW: 向後搜尋
+            fr: Rechercher vers l'arrière
+            de: Rückwärts suchen
+            ja: 後方検索
+            ko: 뒤로 검색
+            es: Buscar hacia atrás
+        - keys:
+            - 'n'
+          description:
+            en: Next search result
+            zh-CN: 下一个搜索结果
+            zh-TW: 下一個搜尋結果
+            fr: Résultat suivant
+            de: Nächstes Suchergebnis
+            ja: 次の検索結果
+            ko: 다음 검색 결과
+            es: Siguiente resultado de búsqueda
+        - keys:
+            - 'N'
+          description:
+            en: Previous search result
+            zh-CN: 上一个搜索结果
+            zh-TW: 上一個搜尋結果
+            fr: Résultat précédent
+            de: Vorheriges Suchergebnis
+            ja: 前の検索結果
+            ko: 이전 검색 결과
+            es: Resultado de búsqueda anterior
+        - keys:
+            - '*'
+          description:
+            en: Search word under cursor forward
+            zh-CN: 向前搜索光标下的单词
+            zh-TW: 向前搜尋游標下的單字
+            fr: Rechercher le mot sous le curseur vers l'avant
+            de: Wort unter dem Cursor vorwärts suchen
+            ja: カーソル下の単語を前方検索
+            ko: 커서 아래 단어를 앞으로 검색
+            es: Buscar palabra bajo el cursor hacia adelante
+        - keys:
+            - '#'
+          description:
+            en: Search word under cursor backward
+            zh-CN: 向后搜索光标下的单词
+            zh-TW: 向後搜尋游標下的單字
+            fr: Rechercher le mot sous le curseur vers l'arrière
+            de: Wort unter dem Cursor rückwärts suchen
+            ja: カーソル下の単語を後方検索
+            ko: 커서 아래 단어를 뒤로 검색
+            es: Buscar palabra bajo el cursor hacia atrás
+        - keys:
+            - ':'
+            - '%'
+            - s
+            - /old/new/g
+          description:
+            en: Replace all occurrences in file
+            zh-CN: 替换文件中所有匹配项
+            zh-TW: 取代檔案中所有相符項目
+            fr: Remplacer toutes les occurrences dans le fichier
+            de: Alle Vorkommen in der Datei ersetzen
+            ja: ファイル内のすべての出現箇所を置換
+            ko: 파일 내 모든 항목 바꾸기
+            es: Reemplazar todas las apariciones en el archivo
+        - keys:
+            - ':'
+            - s
+            - /old/new/g
+          description:
+            en: Replace all occurrences in current line
+            zh-CN: 替换当前行中所有匹配项
+            zh-TW: 取代目前行中所有相符項目
+            fr: Remplacer toutes les occurrences dans la ligne courante
+            de: Alle Vorkommen in der aktuellen Zeile ersetzen
+            ja: 現在の行のすべての出現箇所を置換
+            ko: 현재 줄의 모든 항목 바꾸기
+            es: Reemplazar todas las apariciones en la línea actual
+    - name:
+        en: Marks & Jumps
+        zh-CN: 标记与跳转
+        zh-TW: 標記與跳轉
+        fr: Marqueurs et sauts
+        de: Markierungen und Sprünge
+        ja: マークとジャンプ
+        ko: 마크와 점프
+        es: Marcas y saltos
+      shortcuts:
+        - keys:
+            - m
+            - '{a-z}'
+          description:
+            en: Set mark at cursor position
+            zh-CN: 在光标位置设置标记
+            zh-TW: 在游標位置設定標記
+            fr: Placer un marqueur à la position du curseur
+            de: Markierung an der Cursorposition setzen
+            ja: カーソル位置にマークを設定
+            ko: 커서 위치에 마크 설정
+            es: Establecer marca en la posición del cursor
+        - keys:
+            - ''''
+            - '{a-z}'
+          description:
+            en: Jump to mark
+            zh-CN: 跳转到标记
+            zh-TW: 跳到標記
+            fr: Aller au marqueur
+            de: Zur Markierung springen
+            ja: マークにジャンプ
+            ko: 마크로 이동
+            es: Saltar a la marca
+        - keys:
+            - ''''
+            - ''''
+          description:
+            en: Jump back to previous position
+            zh-CN: 跳回上一个位置
+            zh-TW: 跳回上一個位置
+            fr: Revenir à la position précédente
+            de: Zur vorherigen Position zurückspringen
+            ja: 前の位置に戻る
+            ko: 이전 위치로 돌아가기
+            es: Volver a la posición anterior
+        - keys:
+            - Ctrl
+            - O
+          description:
+            en: Jump to older position in jump list
+            zh-CN: 跳转到跳转列表中较旧的位置
+            zh-TW: 跳到跳轉清單中較舊的位置
+            fr: Aller à la position précédente dans la liste de sauts
+            de: Zur älteren Position in der Sprungliste
+            ja: ジャンプリストの前の位置へ
+            ko: 점프 목록에서 이전 위치로 이동
+            es: Ir a posición anterior en la lista de saltos
+        - keys:
+            - Ctrl
+            - I
+          description:
+            en: Jump to newer position in jump list
+            zh-CN: 跳转到跳转列表中较新的位置
+            zh-TW: 跳到跳轉清單中較新的位置
+            fr: Aller à la position suivante dans la liste de sauts
+            de: Zur neueren Position in der Sprungliste
+            ja: ジャンプリストの次の位置へ
+            ko: 점프 목록에서 다음 위치로 이동
+            es: Ir a posición siguiente en la lista de saltos
+        - keys:
+            - ':'
+            - marks
+          description:
+            en: List all marks
+            zh-CN: 列出所有标记
+            zh-TW: 列出所有標記
+            fr: Lister tous les marqueurs
+            de: Alle Markierungen auflisten
+            ja: すべてのマークを一覧表示
+            ko: 모든 마크 나열
+            es: Listar todas las marcas
+        - keys:
+            - '`'
+            - .
+          description:
+            en: Jump to position of last edit
+            zh-CN: 跳转到上次编辑的位置
+            zh-TW: 跳到上次編輯的位置
+            fr: Aller à la position de la dernière modification
+            de: Zur Position der letzten Bearbeitung springen
+            ja: 最後の編集位置にジャンプ
+            ko: 마지막 편집 위치로 이동
+            es: Saltar a la posición de la última edición
+    - name:
+        en: Window & Tab
+        zh-CN: 窗口与标签
+        zh-TW: 視窗與分頁
+        fr: Fenêtre et onglet
+        de: Fenster und Tab
+        ja: ウィンドウとタブ
+        ko: 창과 탭
+        es: Ventana y pestaña
+      shortcuts:
+        - keys:
+            - ':'
+            - sp
+          description:
+            en: Horizontal split
+            zh-CN: 水平分割
+            zh-TW: 水平分割
+            fr: Division horizontale
+            de: Horizontale Teilung
+            ja: 水平分割
+            ko: 수평 분할
+            es: División horizontal
+        - keys:
+            - ':'
+            - vsp
+          description:
+            en: Vertical split
+            zh-CN: 垂直分割
+            zh-TW: 垂直分割
+            fr: Division verticale
+            de: Vertikale Teilung
+            ja: 垂直分割
+            ko: 수직 분할
+            es: División vertical
+        - keys:
+            - Ctrl
+            - W
+            - h
+          description:
+            en: Move to left split
+            zh-CN: 移动到左侧分割窗口
+            zh-TW: 移動到左側分割視窗
+            fr: Aller au panneau de gauche
+            de: Zum linken Fenster wechseln
+            ja: 左の分割ウィンドウに移動
+            ko: 왼쪽 분할 창으로 이동
+            es: Ir a la división izquierda
+        - keys:
+            - Ctrl
+            - W
+            - j
+          description:
+            en: Move to split below
+            zh-CN: 移动到下方分割窗口
+            zh-TW: 移動到下方分割視窗
+            fr: Aller au panneau du bas
+            de: Zum unteren Fenster wechseln
+            ja: 下の分割ウィンドウに移動
+            ko: 아래 분할 창으로 이동
+            es: Ir a la división inferior
+        - keys:
+            - Ctrl
+            - W
+            - k
+          description:
+            en: Move to split above
+            zh-CN: 移动到上方分割窗口
+            zh-TW: 移動到上方分割視窗
+            fr: Aller au panneau du haut
+            de: Zum oberen Fenster wechseln
+            ja: 上の分割ウィンドウに移動
+            ko: 위 분할 창으로 이동
+            es: Ir a la división superior
+        - keys:
+            - Ctrl
+            - W
+            - l
+          description:
+            en: Move to right split
+            zh-CN: 移动到右侧分割窗口
+            zh-TW: 移動到右側分割視窗
+            fr: Aller au panneau de droite
+            de: Zum rechten Fenster wechseln
+            ja: 右の分割ウィンドウに移動
+            ko: 오른쪽 분할 창으로 이동
+            es: Ir a la división derecha
+        - keys:
+            - Ctrl
+            - W
+            - +
+          description:
+            en: Increase split height
+            zh-CN: 增加分割窗口高度
+            zh-TW: 增加分割視窗高度
+            fr: Augmenter la hauteur du panneau
+            de: Fensterhöhe vergrößern
+            ja: 分割ウィンドウの高さを増やす
+            ko: 분할 창 높이 늘리기
+            es: Aumentar altura de la división
+        - keys:
+            - Ctrl
+            - W
+            - '-'
+          description:
+            en: Decrease split height
+            zh-CN: 减少分割窗口高度
+            zh-TW: 減少分割視窗高度
+            fr: Diminuer la hauteur du panneau
+            de: Fensterhöhe verringern
+            ja: 分割ウィンドウの高さを減らす
+            ko: 분할 창 높이 줄이기
+            es: Disminuir altura de la división
+        - keys:
+            - ':'
+            - tabnew
+          description:
+            en: Open new tab
+            zh-CN: 新建标签页
+            zh-TW: 新增分頁
+            fr: Ouvrir un nouvel onglet
+            de: Neuen Tab öffnen
+            ja: 新しいタブを開く
+            ko: 새 탭 열기
+            es: Abrir nueva pestaña
+        - keys:
+            - g
+            - t
+          description:
+            en: Go to next tab
+            zh-CN: 转到下一个标签页
+            zh-TW: 移到下一個分頁
+            fr: Aller à l'onglet suivant
+            de: Zum nächsten Tab
+            ja: 次のタブに移動
+            ko: 다음 탭으로 이동
+            es: Ir a la pestaña siguiente
+        - keys:
+            - g
+            - T
+          description:
+            en: Go to previous tab
+            zh-CN: 转到上一个标签页
+            zh-TW: 移到上一個分頁
+            fr: Aller à l'onglet précédent
+            de: Zum vorherigen Tab
+            ja: 前のタブに移動
+            ko: 이전 탭으로 이동
+            es: Ir a la pestaña anterior
+        - keys:
+            - ':'
+            - q
+          description:
+            en: Quit
+            zh-CN: 退出
+            zh-TW: 離開
+            fr: Quitter
+            de: Beenden
+            ja: 終了
+            ko: 종료
+            es: Salir
+        - keys:
+            - ':'
+            - w
+          description:
+            en: Save file
+            zh-CN: 保存文件
+            zh-TW: 儲存檔案
+            fr: Enregistrer le fichier
+            de: Datei speichern
+            ja: ファイルを保存
+            ko: 파일 저장
+            es: Guardar archivo
+        - keys:
+            - ':'
+            - wq
+          description:
+            en: Save and quit
+            zh-CN: 保存并退出
+            zh-TW: 儲存並離開
+            fr: Enregistrer et quitter
+            de: Speichern und beenden
+            ja: 保存して終了
+            ko: 저장하고 종료
+            es: Guardar y salir
+        - keys:
+            - ':'
+            - q!
+          description:
+            en: Quit without saving
+            zh-CN: 不保存退出
+            zh-TW: 不儲存離開
+            fr: Quitter sans enregistrer
+            de: Beenden ohne zu speichern
+            ja: 保存せずに終了
+            ko: 저장하지 않고 종료
+            es: Salir sin guardar
+    - name:
+        en: Text Objects
+        zh-CN: 文本对象
+        zh-TW: 文字物件
+        fr: Objets texte
+        de: Textobjekte
+        ja: テキストオブジェクト
+        ko: 텍스트 객체
+        es: Objetos de texto
+      shortcuts:
+        - keys:
+            - i
+            - w
+          description:
+            en: Inner word
+            zh-CN: 内部单词
+            zh-TW: 內部單字
+            fr: Mot intérieur
+            de: Inneres Wort
+            ja: 内側の単語
+            ko: 안쪽 단어
+            es: Palabra interior
+        - keys:
+            - a
+            - w
+          description:
+            en: A word (including surrounding spaces)
+            zh-CN: 一个单词（包含周围空格）
+            zh-TW: 一個單字（包含周圍空格）
+            fr: Un mot (espaces compris)
+            de: Ein Wort (mit umgebenden Leerzeichen)
+            ja: 単語（周囲の空白を含む）
+            ko: 단어 (주변 공백 포함)
+            es: Una palabra (incluyendo espacios)
+        - keys:
+            - i
+            - s
+          description:
+            en: Inner sentence
+            zh-CN: 内部句子
+            zh-TW: 內部句子
+            fr: Phrase intérieure
+            de: Innerer Satz
+            ja: 内側の文
+            ko: 안쪽 문장
+            es: Oración interior
+        - keys:
+            - a
+            - s
+          description:
+            en: A sentence (including trailing space)
+            zh-CN: 一个句子（包含尾随空格）
+            zh-TW: 一個句子（包含尾隨空格）
+            fr: Une phrase (espace suivant compris)
+            de: Ein Satz (mit nachfolgendem Leerzeichen)
+            ja: 文（後続の空白を含む）
+            ko: 문장 (뒤따르는 공백 포함)
+            es: Una oración (incluyendo espacio final)
+        - keys:
+            - i
+            - p
+          description:
+            en: Inner paragraph
+            zh-CN: 内部段落
+            zh-TW: 內部段落
+            fr: Paragraphe intérieur
+            de: Innerer Absatz
+            ja: 内側の段落
+            ko: 안쪽 단락
+            es: Párrafo interior
+        - keys:
+            - a
+            - p
+          description:
+            en: A paragraph (including surrounding blank lines)
+            zh-CN: 一个段落（包含周围空行）
+            zh-TW: 一個段落（包含周圍空行）
+            fr: Un paragraphe (lignes vides comprises)
+            de: Ein Absatz (mit umgebenden Leerzeilen)
+            ja: 段落（周囲の空行を含む）
+            ko: 단락 (주변 빈 줄 포함)
+            es: Un párrafo (incluyendo líneas en blanco)
+        - keys:
+            - i
+            - '"'
+          description:
+            en: Inside double quotes
+            zh-CN: 双引号内部
+            zh-TW: 雙引號內部
+            fr: À l'intérieur des guillemets doubles
+            de: Innerhalb doppelter Anführungszeichen
+            ja: ダブルクォートの内側
+            ko: 큰따옴표 내부
+            es: Dentro de comillas dobles
+        - keys:
+            - a
+            - '"'
+          description:
+            en: Around double quotes (including quotes)
+            zh-CN: 包含双引号
+            zh-TW: 包含雙引號
+            fr: Autour des guillemets doubles (guillemets compris)
+            de: Um doppelte Anführungszeichen (einschließlich Zeichen)
+            ja: ダブルクォートを含む
+            ko: 큰따옴표 포함
+            es: Alrededor de comillas dobles (incluyendo comillas)
+        - keys:
+            - i
+            - (
+          description:
+            en: Inside parentheses
+            zh-CN: 括号内部
+            zh-TW: 括號內部
+            fr: À l'intérieur des parenthèses
+            de: Innerhalb der Klammern
+            ja: 括弧の内側
+            ko: 괄호 내부
+            es: Dentro de paréntesis
+        - keys:
+            - a
+            - (
+          description:
+            en: Around parentheses (including parens)
+            zh-CN: 包含括号
+            zh-TW: 包含括號
+            fr: Autour des parenthèses (parenthèses comprises)
+            de: Um Klammern (einschließlich Klammern)
+            ja: 括弧を含む
+            ko: 괄호 포함
+            es: Alrededor de paréntesis (incluyendo paréntesis)
+        - keys:
+            - i
+            - '{'
+          description:
+            en: Inside braces
+            zh-CN: 花括号内部
+            zh-TW: 大括號內部
+            fr: À l'intérieur des accolades
+            de: Innerhalb der geschweiften Klammern
+            ja: 波括弧の内側
+            ko: 중괄호 내부
+            es: Dentro de llaves
+        - keys:
+            - a
+            - '{'
+          description:
+            en: Around braces (including braces)
+            zh-CN: 包含花括号
+            zh-TW: 包含大括號
+            fr: Autour des accolades (accolades comprises)
+            de: Um geschweifte Klammern (einschließlich Klammern)
+            ja: 波括弧を含む
+            ko: 중괄호 포함
+            es: Alrededor de llaves (incluyendo llaves)
+        - keys:
+            - i
+            - t
+          description:
+            en: Inside HTML/XML tag
+            zh-CN: HTML/XML标签内部
+            zh-TW: HTML/XML標籤內部
+            fr: À l'intérieur de la balise HTML/XML
+            de: Innerhalb des HTML/XML-Tags
+            ja: HTML/XMLタグの内側
+            ko: HTML/XML 태그 내부
+            es: Dentro de etiqueta HTML/XML
+        - keys:
+            - a
+            - t
+          description:
+            en: Around HTML/XML tag (including tags)
+            zh-CN: 包含HTML/XML标签
+            zh-TW: 包含HTML/XML標籤
+            fr: Autour de la balise HTML/XML (balises comprises)
+            de: Um HTML/XML-Tag (einschließlich Tags)
+            ja: HTML/XMLタグを含む
+            ko: HTML/XML 태그 포함
+            es: Alrededor de etiqueta HTML/XML (incluyendo etiquetas)

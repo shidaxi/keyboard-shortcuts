@@ -1,0 +1,12 @@
+{
+  "name": "keyboard-shortcuts",
+  "version": "1.0.0",
+  "description": "Keyboard shortcuts cheat sheet for macOS power users",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && open dist/index.html"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

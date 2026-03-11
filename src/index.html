@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keyboard Shortcuts</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    /* ========== CSS Variables ========== */
+    :root {
+      --c-bg: #f5f6f8;
+      --c-surface: #ffffff;
+      --c-surface-hover: #f0f4ff;
+      --c-border: #e2e5ea;
+      --c-text: #1a1d23;
+      --c-text-muted: #6b7280;
+      --c-accent: #4f6ef7;
+      --c-accent-soft: rgba(79,110,247,.08);
+      --c-sidebar: #ffffff;
+      --c-sidebar-active: linear-gradient(135deg, #4f6ef7, #6c8cfc);
+      --c-key-bg: linear-gradient(180deg, #fafbfc 0%, #eff1f3 100%);
+      --c-key-border: #d0d4da;
+      --c-key-shadow: #b8bcc4;
+      --c-key-text: #2d3142;
+      --c-key-special-bg: linear-gradient(180deg, #e8ecf4 0%, #dce1ec 100%);
+      --c-group-header: rgba(79,110,247,.04);
+      --c-scrollbar: rgba(0,0,0,.12);
+      --sidebar-w: 240px;
+      --topbar-h: 56px;
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    [data-bs-theme="dark"] {
+      --si-filter: invert(1) brightness(0.85);
+      --c-bg: #0c0d12;
+      --c-surface: #16171f;
+      --c-surface-hover: #1e2030;
+      --c-border: #2a2d3a;
+      --c-text: #e4e6eb;
+      --c-text-muted: #8b8fa4;
+      --c-accent: #6b8aff;
+      --c-accent-soft: rgba(107,138,255,.1);
+      --c-sidebar: #111219;
+      --c-sidebar-active: linear-gradient(135deg, #4f6ef7, #6c8cfc);
+      --c-key-bg: linear-gradient(180deg, #24263a 0%, #1c1e30 100%);
+      --c-key-border: #3a3d52;
+      --c-key-shadow: #0a0b12;
+      --c-key-text: #d0d4e4;
+      --c-key-special-bg: linear-gradient(180deg, #2e3150 0%, #262845 100%);
+      --c-group-header: rgba(107,138,255,.05);
+      --c-scrollbar: rgba(255,255,255,.08);
+    }
+
+    /* ========== Reset & Base ========== */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+      background: var(--c-bg);
+      color: var(--c-text);
+      padding-left: var(--sidebar-w);
+      -webkit-font-smoothing: antialiased;
+      transition: background .3s, color .3s;
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--c-scrollbar); border-radius: 3px; }
+
+    /* ========== Sidebar ========== */
+    .sidebar {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: var(--sidebar-w);
+      background: var(--c-sidebar);
+      border-right: 1px solid var(--c-border);
+      display: flex;
+      flex-direction: column;
+      z-index: 1000;
+      transition: background .3s, border-color .3s;
+    }
+
+    .sidebar-brand {
+      padding: 20px 20px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      color: var(--c-accent);
+      border-bottom: 1px solid var(--c-border);
+      flex-shrink: 0;
+    }
+
+    .sidebar-brand i { font-size: 1.3rem; }
+
+    .sidebar-nav {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 10px;
+    }
+
+    .sidebar-nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      margin-bottom: 2px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      color: var(--c-text-muted);
+      font-size: .875rem;
+      font-weight: 500;
+      transition: all .15s ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sidebar-nav a i { font-size: 1.05rem; min-width: 18px; text-align: center; }
+    .sidebar-nav a .si-icon,
+    .app-icon-circle .si-icon {
+      flex-shrink: 0;
+      opacity: .7;
+      filter: var(--si-filter, none);
+    }
+
+    .sidebar-nav a:hover {
+      background: var(--c-accent-soft);
+      color: var(--c-accent);
+    }
+
+    .sidebar-nav a.active {
+      background: var(--c-sidebar-active);
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(79,110,247,.25);
+    }
+
+    .sidebar-count {
+      margin-left: auto;
+      font-size: .7rem;
+      background: var(--c-accent-soft);
+      color: var(--c-accent);
+      padding: 1px 7px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .sidebar-nav a.active .sidebar-count {
+      background: rgba(255,255,255,.2);
+      color: #fff;
+    }
+
+    .sidebar-nav a.active .si-icon {
+      filter: invert(1) !important;
+      opacity: 1;
+    }
+
+    /* ========== Top Bar ========== */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: var(--sidebar-w);
+      right: 0;
+      height: var(--topbar-h);
+      background: var(--c-sidebar);
+      border-bottom: 1px solid var(--c-border);
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      gap: 12px;
+      z-index: 999;
+      transition: background .3s, border-color .3s;
+      backdrop-filter: blur(12px);
+    }
+
+    /* Search */
+    .search-box {
+      flex: 1;
+      max-width: 420px;
+      position: relative;
+    }
+
+    .search-box i {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--c-text-muted);
+      font-size: .9rem;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 8px 12px 8px 36px;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius-sm);
+      background: var(--c-bg);
+      color: var(--c-text);
+      font-size: .875rem;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+
+    .search-box input::placeholder { color: var(--c-text-muted); }
+
+    .search-box input:focus {
+      border-color: var(--c-accent);
+      box-shadow: 0 0 0 3px var(--c-accent-soft);
+    }
+
+    .top-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius-sm);
+      background: var(--c-surface);
+      color: var(--c-text);
+      cursor: pointer;
+      font-size: 1.05rem;
+      transition: all .15s;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--c-accent);
+      color: var(--c-accent);
+      background: var(--c-accent-soft);
+    }
+
+    .lang-btn {
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius-sm);
+      background: var(--c-surface);
+      color: var(--c-text);
+      font-size: .82rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all .15s;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--c-accent);
+      color: var(--c-accent);
+    }
+
+    /* ========== Main Content ========== */
+    .main-content {
+      padding: calc(var(--topbar-h) + 24px) 32px 48px;
+    }
+
+    /* App section */
+    .app-section {
+      margin-bottom: 40px;
+      scroll-margin-top: calc(var(--topbar-h) + 16px);
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--c-accent);
+    }
+
+    .app-icon-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--c-sidebar-active);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .app-icon-circle .si-icon {
+      filter: invert(1) !important;
+      opacity: 1;
+    }
+
+    .app-header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -.01em;
+    }
+
+    .app-badge {
+      font-size: .72rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 12px;
+      background: var(--c-accent-soft);
+      color: var(--c-accent);
+    }
+
+    /* Group card */
+    .group-card {
+      background: var(--c-surface);
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      margin-bottom: 14px;
+      overflow: hidden;
+      transition: background .3s, border-color .3s;
+    }
+
+    .group-header {
+      padding: 10px 16px;
+      font-size: .82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--c-text-muted);
+      background: var(--c-group-header);
+      border-bottom: 1px solid var(--c-border);
+    }
+
+    /* Shortcuts grid */
+    .shortcuts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 860px) {
+      .shortcuts-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Shortcut row */
+    .shortcut-row {
+      display: flex;
+      align-items: center;
+      padding: 10px 16px;
+      gap: 12px;
+      border-bottom: 1px solid var(--c-border);
+      border-right: 1px solid var(--c-border);
+      transition: background .1s;
+    }
+
+    .shortcuts-grid .shortcut-row:nth-child(2n) { border-right: none; }
+    .shortcut-row:hover { background: var(--c-surface-hover); }
+    .shortcut-row.search-highlight { background: var(--c-accent-soft); }
+
+    .shortcut-desc {
+      flex: 1;
+      font-size: .875rem;
+      color: var(--c-text);
+      line-height: 1.4;
+    }
+
+    /* ========== Key Caps ========== */
+    .key-combo {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .key-plus {
+      font-size: .65rem;
+      color: var(--c-text-muted);
+      opacity: .6;
+      user-select: none;
+    }
+
+    kbd.key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 7px;
+      background: var(--c-key-bg);
+      border: 1px solid var(--c-key-border);
+      border-bottom-width: 2px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(0,0,0,.06), inset 0 1px 0 rgba(255,255,255,.4);
+      color: var(--c-key-text);
+      font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+      font-size: .75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      line-height: 1;
+      transition: all .3s;
+    }
+
+    kbd.key.key-special {
+      background: var(--c-key-special-bg);
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+      font-size: .72rem;
+      letter-spacing: .01em;
+    }
+
+    /* ========== No results ========== */
+    .no-results {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--c-text-muted);
+    }
+
+    .no-results i { font-size: 3rem; display: block; margin-bottom: 12px; opacity: .4; }
+
+    /* ========== Mobile ========== */
+    .mobile-toggle {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--c-sidebar-active);
+      color: #fff;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      z-index: 1001;
+      box-shadow: 0 4px 16px rgba(79,110,247,.3);
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (max-width: 860px) {
+      body { padding-left: 0; }
+      .sidebar { transform: translateX(-100%); transition: transform .25s ease; }
+      .sidebar.open { transform: translateX(0); box-shadow: 4px 0 24px rgba(0,0,0,.15); }
+      .top-bar { left: 0; }
+      .main-content { padding-left: 16px; padding-right: 16px; }
+      .mobile-toggle { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Mobile sidebar toggle -->
+  <button class="mobile-toggle" id="mobileToggle"><i class="bi bi-list"></i></button>
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <i class="bi bi-keyboard"></i>
+      <span>Shortcuts</span>
+    </div>
+    <div class="sidebar-nav" id="sidebarNav"></div>
+  </nav>
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <div class="search-box">
+      <i class="bi bi-search"></i>
+      <input type="text" id="searchInput" placeholder="Search shortcuts..." autocomplete="off">
+    </div>
+    <div class="top-bar-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle theme">
+        <i class="bi bi-moon-fill"></i>
+      </button>
+      <div class="dropdown">
+        <button class="lang-btn dropdown-toggle" data-bs-toggle="dropdown">
+          <i class="bi bi-translate"></i>
+          <span id="currentLang">English</span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end" id="langMenu"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-content" id="content"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    /* ========== Config ========== */
+    const LANGS = [
+      { code: 'en',    label: 'English' },
+      { code: 'zh-CN', label: '简体中文' },
+      { code: 'zh-TW', label: '繁體中文' },
+      { code: 'fr',    label: 'Français' },
+      { code: 'de',    label: 'Deutsch' },
+      { code: 'ja',    label: '日本語' },
+      { code: 'ko',    label: '한국어' },
+      { code: 'es',    label: 'Español' },
+    ];
+
+    // Simple Icons CDN SVGs for brand icons, bootstrap-icons for the rest
+    const SI_ICONS = {
+      chrome: 'googlechrome',
+      vim: 'vim',
+      vscode: 'visualstudiocode',
+      cursor: 'cursor',
+    };
+
+    const BI_ICONS = {
+      apple: 'bi-apple',
+      terminal: 'bi-terminal',
+    };
+
+    const SPECIAL_KEYS = new Set([
+      'Cmd','Ctrl','Option','Shift','Alt','Fn','Enter','Return',
+      'Esc','Tab','Space','Backspace','Delete','Escape',
+    ]);
+
+    let currentLang = 'en';
+    let shortcuts = [];
+    let searchQuery = '';
+
+    /* ========== Helpers ========== */
+    function t(obj) {
+      if (!obj) return '';
+      if (typeof obj === 'string') return obj;
+      return obj[currentLang] || obj['en'] || '';
+    }
+
+    function appId(app) {
+      return 'app-' + app.replace(/[^a-zA-Z0-9]/g, '-');
+    }
+
+    function escHtml(s) {
+      return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function appIcon(iconKey, size = 16) {
+      if (SI_ICONS[iconKey]) {
+        const slug = SI_ICONS[iconKey];
+        return `<img class="si-icon" src="https://cdn.jsdelivr.net/npm/simple-icons/icons/${slug}.svg" width="${size}" height="${size}" alt="">`;
+      }
+      const bi = BI_ICONS[iconKey] || 'bi-app';
+      return `<i class="bi ${bi}"></i>`;
+    }
+
+    function countShortcuts(app) {
+      return app.groups.reduce((sum, g) => sum + g.shortcuts.length, 0);
+    }
+
+    function renderKey(key) {
+      const cls = SPECIAL_KEYS.has(key) ? 'key key-special' : 'key';
+      return `<kbd class="${cls}">${escHtml(key)}</kbd>`;
+    }
+
+    function renderKeys(keys) {
+      return `<span class="key-combo">${keys.map((k, i) =>
+        renderKey(k) + (i < keys.length - 1 ? '<span class="key-plus">+</span>' : '')
+      ).join('')}</span>`;
+    }
+
+    function matchSearch(sc) {
+      if (!searchQuery) return true;
+      const q = searchQuery.toLowerCase();
+      const desc = t(sc.description).toLowerCase();
+      const keys = sc.keys.join(' ').toLowerCase();
+      return desc.includes(q) || keys.includes(q);
+    }
+
+    /* ========== Render ========== */
+    function render() {
+      // Sidebar nav
+      const nav = document.getElementById('sidebarNav');
+      nav.innerHTML = shortcuts.map(app => `
+        <a href="#${appId(app.app)}" data-target="${appId(app.app)}">
+          ${appIcon(app.icon, 16)}
+          <span style="overflow:hidden;text-overflow:ellipsis">${escHtml(app.app)}</span>
+          <span class="sidebar-count">${countShortcuts(app)}</span>
+        </a>
+      `).join('');
+
+      // Language menu
+      const langMenu = document.getElementById('langMenu');
+      langMenu.innerHTML = LANGS.map(l => `
+        <li><a class="dropdown-item${l.code === currentLang ? ' active' : ''}" href="#" data-lang="${l.code}">${l.label}</a></li>
+      `).join('');
+      document.getElementById('currentLang').textContent =
+        LANGS.find(l => l.code === currentLang).label;
+
+      // Main content
+      const content = document.getElementById('content');
+      let html = '';
+      let hasResults = false;
+
+      for (const app of shortcuts) {
+        let groupsHtml = '';
+
+        for (const group of app.groups) {
+          const matched = group.shortcuts.filter(matchSearch);
+          if (matched.length === 0) continue;
+          hasResults = true;
+
+          groupsHtml += `
+            <div class="group-card">
+              <div class="group-header">${escHtml(t(group.name))}</div>
+              <div class="shortcuts-grid">
+                ${matched.map(sc => `
+                  <div class="shortcut-row${searchQuery && matchSearch(sc) ? ' search-highlight' : ''}">
+                    <span class="shortcut-desc">${escHtml(t(sc.description))}</span>
+                    ${renderKeys(sc.keys)}
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }
+
+        if (groupsHtml) {
+          html += `
+            <section class="app-section" id="${appId(app.app)}">
+              <div class="app-header">
+                <div class="app-icon-circle">
+                  ${appIcon(app.icon, 20)}
+                </div>
+                <h2>${escHtml(app.app)}</h2>
+                <span class="app-badge">${countShortcuts(app)} shortcuts</span>
+              </div>
+              ${groupsHtml}
+            </section>
+          `;
+        }
+      }
+
+      if (!hasResults) {
+        html = `
+          <div class="no-results">
+            <i class="bi bi-search"></i>
+            <p>No shortcuts found for "<strong>${escHtml(searchQuery)}</strong>"</p>
+          </div>
+        `;
+      }
+
+      content.innerHTML = html;
+      updateActiveLink();
+    }
+
+    /* ========== Scroll Spy ========== */
+    function updateActiveLink() {
+      const sections = document.querySelectorAll('.app-section');
+      const links = document.querySelectorAll('.sidebar-nav a');
+      let current = '';
+
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top <= 120) current = sec.id;
+      });
+
+      links.forEach(link => {
+        link.classList.toggle('active', link.dataset.target === current);
+      });
+    }
+
+    /* ========== Theme ========== */
+    function setTheme(dark) {
+      document.documentElement.setAttribute('data-bs-theme', dark ? 'dark' : 'light');
+      document.getElementById('themeToggle').innerHTML =
+        `<i class="bi ${dark ? 'bi-sun-fill' : 'bi-moon-fill'}"></i>`;
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    }
+
+    /* ========== Init ========== */
+    async function init() {
+      const res = await fetch('shortcuts.json');
+      shortcuts = await res.json();
+      render();
+
+      // Search with debounce
+      let debounce;
+      document.getElementById('searchInput').addEventListener('input', e => {
+        clearTimeout(debounce);
+        debounce = setTimeout(() => {
+          searchQuery = e.target.value.trim();
+          render();
+        }, 200);
+      });
+
+      // Keyboard shortcut for search
+      document.addEventListener('keydown', e => {
+        if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+          e.preventDefault();
+          document.getElementById('searchInput').focus();
+        }
+        if (e.key === 'Escape') {
+          document.getElementById('searchInput').blur();
+        }
+      });
+
+      // Language switch
+      document.getElementById('langMenu').addEventListener('click', e => {
+        const lang = e.target.dataset.lang;
+        if (lang) { e.preventDefault(); currentLang = lang; render(); }
+      });
+
+      // Theme toggle
+      document.getElementById('themeToggle').addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-bs-theme') === 'dark';
+        setTheme(!isDark);
+      });
+
+      // Mobile sidebar toggle
+      document.getElementById('mobileToggle').addEventListener('click', () => {
+        document.getElementById('sidebar').classList.toggle('open');
+      });
+
+      // Close sidebar on nav click (mobile)
+      document.getElementById('sidebarNav').addEventListener('click', () => {
+        document.getElementById('sidebar').classList.remove('open');
+      });
+
+      // Scroll spy
+      window.addEventListener('scroll', updateActiveLink, { passive: true });
+
+      // Init theme
+      const saved = localStorage.getItem('theme');
+      setTheme(saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches));
+    }
+
+    init();
+  </script>
+</body>
+</html>
